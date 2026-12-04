@@ -1,0 +1,1001 @@
+OrderID,Date,CustomerID,Region,ProductName,Category,Quantity,UnitPrice,TotalAmount,OrderStatus,SalesAgent
+ORD2025000001,2025-06-12,CUST00085,North,Tablet,Electronics,1,43394.74,43394.74,Completed,Myra Singh
+ORD2025000002,2025-01-07,CUST00055,South,Dry Fruits,Grocery,1,1120.46,1120.46,Completed,Vihaan Rao
+ORD2025000003,2025-09-03,CUST00131,North,Rice Bag,Grocery,1,1727.11,1727.11,Completed,Dev Kapoor
+ORD2025000004,2025-06-16,CUST00166,North,Handbag,Fashion,1,4474.61,4474.61,Completed,Ira Malhotra
+ORD2025000005,2025-10-09,CUST00066,West,T-Shirt,Fashion,2,472.96,945.92,Completed,Arjun Mehta
+ORD2025000006,2025-08-14,CUST00192,East,Moisturizer,Beauty,1,1433.38,1433.38,Completed,Aarav Shah
+ORD2025000007,2025-10-15,CUST00160,West,Tablet,Electronics,4,28549.14,114196.56,Completed,Mira Joshi
+ORD2025000008,2025-06-18,CUST00042,North,Rice Bag,Grocery,1,469.54,469.54,Completed,Dev Kapoor
+ORD2025000009,2025-01-03,CUST00235,East,Cookware Set,Home & Kitchen,2,1907.75,3815.5,Completed,Diya Patel
+ORD2025000010,2025-02-17,CUST00011,East,Headphones,Electronics,1,8469.13,8469.13,Completed,Ishaan Das
+ORD2025000011,2025-06-17,CUST00164,West,Jeans,Fashion,2,926.95,1853.9,Cancelled,Mira Joshi
+ORD2025000012,2025-05-26,CUST00110,South,Perfume,Beauty,2,1932.97,3865.94,Completed,Saanvi Nair
+ORD2025000013,2025-10-17,CUST00164,North,Cooking Oil,Grocery,1,229.03,229.03,Returned,Aditi Verma
+ORD2025000014,2025-05-31,CUST00194,North,Cooking Oil,Grocery,5,464.04,2320.2,Returned,Aditi Verma
+ORD2025000015,2025-11-10,CUST00172,North,Rice Bag,Grocery,1,892.25,892.25,Cancelled,Ira Malhotra
+ORD2025000016,2025-03-10,CUST00163,East,Snack Box,Grocery,1,387.03,387.03,Completed,Kabir Mehta
+ORD2025000017,2025-05-21,CUST00211,West,Jeans,Fashion,2,1554.3,3108.6,Completed,Sara Khan
+ORD2025000018,2025-10-04,CUST00176,East,Headphones,Electronics,3,1062.09,3186.27,Completed,Anaya Roy
+ORD2025000019,2025-02-15,CUST00204,South,Face Serum,Beauty,1,1448.05,1448.05,Completed,Vihaan Rao
+ORD2025000020,2025-04-28,CUST00101,South,T-Shirt,Fashion,1,859.95,859.95,Completed,Advik Reddy
+ORD2025000021,2025-10-02,CUST00051,West,T-Shirt,Fashion,4,1276.65,5106.6,Completed,Mira Joshi
+ORD2025000022,2025-08-03,CUST00059,West,Mixer Grinder,Home & Kitchen,3,2528.07,7584.21,Completed,Riya Desai
+ORD2025000023,2025-10-11,CUST00154,West,Tablet,Electronics,8,8578.65,68629.2,Completed,Arjun Mehta
+ORD2025000024,2025-07-08,CUST00133,South,Moisturizer,Beauty,2,510.03,1020.06,Completed,Advik Reddy
+ORD2025000025,2025-11-10,CUST00020,West,Snack Box,Grocery,2,351.1,702.2,Completed,Riya Desai
+ORD2025000026,2025-11-17,CUST00052,South,Coffee Pack,Grocery,1,483.44,483.44,Completed,Advik Reddy
+ORD2025000027,2025-12-22,CUST00242,West,T-Shirt,Fashion,5,1515.26,7576.3,Completed,Arjun Mehta
+ORD2025000028,2025-02-14,CUST00182,North,Shampoo,Beauty,1,433.61,433.61,Completed,Reyansh Gupta
+ORD2025000029,2025-08-04,CUST00189,North,Sneakers,Fashion,3,4541.78,13625.34,Completed,Reyansh Gupta
+ORD2025000030,2025-02-11,CUST00050,West,Jeans,Fashion,1,2402.09,2402.09,Completed,Riya Desai
+ORD2025000031,2025-03-25,CUST00017,South,Sneakers,Fashion,2,1337.54,2675.08,Completed,Saanvi Nair
+ORD2025000032,2025-04-20,CUST00073,North,Mixer Grinder,Home & Kitchen,2,5251.39,10502.78,Completed,Myra Singh
+ORD2025000033,2025-08-24,CUST00215,South,Smartwatch,Electronics,2,7189.72,14379.44,Completed,Tara Iyer
+ORD2025000034,2025-06-07,CUST00127,South,Jeans,Fashion,4,1936.88,7747.52,Completed,Vihaan Rao
+ORD2025000035,2025-11-12,CUST00197,East,Face Serum,Beauty,1,445.56,445.56,Completed,Kabir Mehta
+ORD2025000036,2025-04-19,CUST00122,East,Smartwatch,Electronics,2,14416.54,28833.08,Completed,Aarav Shah
+ORD2025000037,2025-08-14,CUST00123,North,Moisturizer,Beauty,1,1516.49,1516.49,Completed,Ira Malhotra
+ORD2025000038,2025-10-06,CUST00151,West,Face Serum,Beauty,1,293.42,293.42,Completed,Riya Desai
+ORD2025000039,2025-12-24,CUST00240,West,Water Purifier,Home & Kitchen,1,16625.4,16625.4,Completed,Arjun Mehta
+ORD2025000040,2025-03-31,CUST00110,East,Snack Box,Grocery,1,520.11,520.11,Completed,Kabir Mehta
+ORD2025000041,2025-09-25,CUST00149,West,Smartwatch,Electronics,1,6199.33,6199.33,Completed,Arjun Mehta
+ORD2025000042,2025-01-31,CUST00230,West,Snack Box,Grocery,2,533.16,1066.32,Completed,Mira Joshi
+ORD2025000043,2025-07-18,CUST00094,West,Rice Bag,Grocery,2,1230.15,2460.3,Completed,Vivaan Shah
+ORD2025000044,2025-06-01,CUST00210,North,Air Fryer,Home & Kitchen,2,13256.21,26512.42,Completed,Reyansh Gupta
+ORD2025000045,2025-12-16,CUST00134,North,Smartwatch,Electronics,1,17686.58,17686.58,Completed,Reyansh Gupta
+ORD2025000046,2025-10-10,CUST00220,West,Face Serum,Beauty,1,332.57,332.57,Completed,Mira Joshi
+ORD2025000047,2025-12-05,CUST00117,East,Jeans,Fashion,1,2000.78,2000.78,Completed,Kabir Mehta
+ORD2025000048,2025-11-07,CUST00158,North,Perfume,Beauty,3,3234.94,9704.82,Returned,Dev Kapoor
+ORD2025000049,2025-05-30,CUST00081,East,Dry Fruits,Grocery,4,536.15,2144.6,Completed,Aarav Shah
+ORD2025000050,2025-09-25,CUST00159,West,Coffee Pack,Grocery,1,438.94,438.94,Completed,Vivaan Shah
+ORD2025000051,2025-01-12,CUST00082,West,Rice Bag,Grocery,2,1780.85,3561.7,Completed,Sara Khan
+ORD2025000052,2025-07-23,CUST00153,East,Laptop,Electronics,1,29330.9,29330.9,Completed,Ishaan Das
+ORD2025000053,2025-01-18,CUST00198,West,Water Purifier,Home & Kitchen,1,13871.4,13871.4,Completed,Sara Khan
+ORD2025000054,2025-09-22,CUST00109,West,Handbag,Fashion,1,5587.4,5587.4,Completed,Vivaan Shah
+ORD2025000055,2025-12-19,CUST00108,South,T-Shirt,Fashion,1,785.18,785.18,Completed,Vihaan Rao
+ORD2025000056,2025-09-06,CUST00081,South,Tablet,Electronics,2,28151.54,56303.08,Completed,Vihaan Rao
+ORD2025000057,2025-11-03,CUST00183,East,Sneakers,Fashion,4,7361.69,29446.76,Completed,Aarav Shah
+ORD2025000058,2025-03-27,CUST00149,North,Smartwatch,Electronics,1,9335.47,9335.47,Cancelled,Myra Singh
+ORD2025000059,2025-12-29,CUST00130,North,Rice Bag,Grocery,2,452.93,905.86,Completed,Myra Singh
+ORD2025000060,2025-07-21,CUST00007,West,Cooking Oil,Grocery,2,160.34,320.68,Completed,Sara Khan
+ORD2025000061,2025-09-04,CUST00028,West,Perfume,Beauty,5,5227.08,26135.4,Completed,Arjun Mehta
+ORD2025000062,2025-10-09,CUST00002,South,Dry Fruits,Grocery,2,768.33,1536.66,Completed,Saanvi Nair
+ORD2025000063,2025-08-22,CUST00213,West,Mixer Grinder,Home & Kitchen,1,5177.23,5177.23,Cancelled,Mira Joshi
+ORD2025000064,2025-04-26,CUST00213,East,Perfume,Beauty,2,953.51,1907.02,Completed,Ishaan Das
+ORD2025000065,2025-08-12,CUST00017,West,Jacket,Fashion,1,4677.41,4677.41,Returned,Sara Khan
+ORD2025000066,2025-08-27,CUST00012,West,Air Fryer,Home & Kitchen,6,13266.11,79596.66,Completed,Mira Joshi
+ORD2025000067,2025-11-09,CUST00196,West,Moisturizer,Beauty,1,878.5,878.5,Completed,Sara Khan
+ORD2025000068,2025-06-25,CUST00132,East,Cookware Set,Home & Kitchen,2,7309.49,14618.98,Completed,Diya Patel
+ORD2025000069,2025-07-03,CUST00078,East,Laptop,Electronics,1,49224.52,49224.52,Completed,Kabir Mehta
+ORD2025000070,2025-07-03,CUST00154,South,T-Shirt,Fashion,1,1056.32,1056.32,Completed,Neel Menon
+ORD2025000071,2025-02-11,CUST00060,East,Dry Fruits,Grocery,4,1926.09,7704.36,Completed,Diya Patel
+ORD2025000072,2025-02-02,CUST00050,North,Laptop,Electronics,2,64756.69,129513.38,Completed,Dev Kapoor
+ORD2025000073,2025-01-08,CUST00092,North,Jacket,Fashion,1,3596.16,3596.16,Completed,Ira Malhotra
+ORD2025000074,2025-09-01,CUST00224,North,Headphones,Electronics,5,10366.87,51834.35,Completed,Reyansh Gupta
+ORD2025000075,2025-06-02,CUST00192,South,Rice Bag,Grocery,3,854.33,2562.99,Completed,Saanvi Nair
+ORD2025000076,2025-11-12,CUST00048,East,T-Shirt,Fashion,1,1095.62,1095.62,Completed,Anaya Roy
+ORD2025000077,2025-09-14,CUST00141,West,Cookware Set,Home & Kitchen,2,7345.08,14690.16,Completed,Mira Joshi
+ORD2025000078,2025-02-21,CUST00222,East,Mixer Grinder,Home & Kitchen,2,3049.44,6098.88,Completed,Diya Patel
+ORD2025000079,2025-02-06,CUST00238,North,Sneakers,Fashion,2,3098.82,6197.64,Completed,Dev Kapoor
+ORD2025000080,2025-05-14,CUST00191,North,Snack Box,Grocery,1,117.09,117.09,Completed,Aditi Verma
+ORD2025000081,2025-12-03,CUST00033,South,Moisturizer,Beauty,1,718.16,718.16,Completed,Vihaan Rao
+ORD2025000082,2025-01-18,CUST00061,West,Handbag,Fashion,4,1861.06,7444.24,Completed,Sara Khan
+ORD2025000083,2025-03-10,CUST00055,East,Tablet,Electronics,4,36561.47,146245.88,Completed,Anaya Roy
+ORD2025000084,2025-01-11,CUST00038,South,Sunscreen,Beauty,3,383.08,1149.24,Completed,Advik Reddy
+ORD2025000085,2025-05-31,CUST00044,North,Cooking Oil,Grocery,6,646.35,3878.1,Cancelled,Aditi Verma
+ORD2025000086,2025-12-28,CUST00080,South,Snack Box,Grocery,3,244.91,734.73,Completed,Advik Reddy
+ORD2025000087,2025-09-07,CUST00139,West,Tablet,Electronics,3,22919.15,68757.45,Completed,Mira Joshi
+ORD2025000088,2025-06-30,CUST00100,West,Vacuum Cleaner,Home & Kitchen,3,9628.35,28885.05,Completed,Mira Joshi
+ORD2025000089,2025-02-22,CUST00106,West,Dry Fruits,Grocery,2,1647.67,3295.34,Completed,Riya Desai
+ORD2025000090,2025-05-10,CUST00062,North,Face Serum,Beauty,1,1159.69,1159.69,Completed,Ira Malhotra
+ORD2025000091,2025-07-11,CUST00038,East,Sneakers,Fashion,1,3476.18,3476.18,Completed,Kabir Mehta
+ORD2025000092,2025-04-11,CUST00250,South,Sunscreen,Beauty,2,1134.94,2269.88,Completed,Saanvi Nair
+ORD2025000093,2025-09-15,CUST00150,East,Moisturizer,Beauty,1,979.33,979.33,Completed,Aarav Shah
+ORD2025000094,2025-12-24,CUST00058,West,Air Fryer,Home & Kitchen,1,5745.22,5745.22,Completed,Sara Khan
+ORD2025000095,2025-03-17,CUST00203,West,Shampoo,Beauty,2,867.08,1734.16,Completed,Arjun Mehta
+ORD2025000096,2025-04-03,CUST00208,North,Mixer Grinder,Home & Kitchen,1,4095.76,4095.76,Returned,Dev Kapoor
+ORD2025000097,2025-02-16,CUST00242,North,Vacuum Cleaner,Home & Kitchen,1,3740.61,3740.61,Cancelled,Dev Kapoor
+ORD2025000098,2025-09-22,CUST00040,South,Dry Fruits,Grocery,3,1214.47,3643.41,Completed,Tara Iyer
+ORD2025000099,2025-06-18,CUST00160,South,Coffee Pack,Grocery,4,275.43,1101.72,Cancelled,Vihaan Rao
+ORD2025000100,2025-04-14,CUST00246,East,Headphones,Electronics,1,3394.67,3394.67,Completed,Kabir Mehta
+ORD2025000101,2025-03-22,CUST00202,East,Sunscreen,Beauty,1,1016.76,1016.76,Completed,Ishaan Das
+ORD2025000102,2025-01-26,CUST00057,South,Headphones,Electronics,1,2177.5,2177.5,Completed,Saanvi Nair
+ORD2025000103,2025-06-23,CUST00224,West,Moisturizer,Beauty,3,1320.07,3960.21,Completed,Sara Khan
+ORD2025000104,2025-09-07,CUST00106,East,Smartphone,Electronics,3,61466.81,184400.43,Completed,Aarav Shah
+ORD2025000105,2025-03-27,CUST00123,South,Cooking Oil,Grocery,1,593.1,593.1,Cancelled,Saanvi Nair
+ORD2025000106,2025-01-01,CUST00140,North,Coffee Pack,Grocery,3,726.98,2180.94,Completed,Reyansh Gupta
+ORD2025000107,2025-06-22,CUST00193,East,Cooking Oil,Grocery,1,676.6,676.6,Completed,Anaya Roy
+ORD2025000108,2025-09-04,CUST00031,South,Snack Box,Grocery,1,646.04,646.04,Completed,Vihaan Rao
+ORD2025000109,2025-05-06,CUST00135,North,Handbag,Fashion,10,2680.92,26809.2,Completed,Reyansh Gupta
+ORD2025000110,2025-04-02,CUST00205,North,Coffee Pack,Grocery,1,305.4,305.4,Completed,Dev Kapoor
+ORD2025000111,2025-02-26,CUST00138,South,Cookware Set,Home & Kitchen,1,4326.5,4326.5,Completed,Saanvi Nair
+ORD2025000112,2025-09-30,CUST00069,West,Cooking Oil,Grocery,1,535.93,535.93,Completed,Sara Khan
+ORD2025000113,2025-11-11,CUST00015,West,T-Shirt,Fashion,2,566.05,1132.1,Completed,Sara Khan
+ORD2025000114,2025-10-08,CUST00138,North,Jeans,Fashion,5,2455.01,12275.05,Cancelled,Reyansh Gupta
+ORD2025000115,2025-07-09,CUST00176,East,T-Shirt,Fashion,7,320.2,2241.4,Completed,Kabir Mehta
+ORD2025000116,2025-09-22,CUST00138,East,Sneakers,Fashion,1,7044.31,7044.31,Completed,Diya Patel
+ORD2025000117,2025-05-25,CUST00245,South,Tablet,Electronics,1,19112.12,19112.12,Completed,Saanvi Nair
+ORD2025000118,2025-01-09,CUST00151,East,Headphones,Electronics,3,1147.03,3441.09,Completed,Anaya Roy
+ORD2025000119,2025-05-15,CUST00128,North,Cookware Set,Home & Kitchen,1,1614.45,1614.45,Completed,Reyansh Gupta
+ORD2025000120,2025-09-14,CUST00014,West,Headphones,Electronics,4,3414.81,13659.24,Returned,Riya Desai
+ORD2025000121,2025-08-25,CUST00140,East,T-Shirt,Fashion,2,710.13,1420.26,Completed,Diya Patel
+ORD2025000122,2025-12-28,CUST00043,North,Coffee Pack,Grocery,1,205.26,205.26,Completed,Myra Singh
+ORD2025000123,2025-12-31,CUST00182,South,Cooking Oil,Grocery,3,337.9,1013.7,Completed,Saanvi Nair
+ORD2025000124,2025-03-30,CUST00041,West,Jeans,Fashion,1,1320.14,1320.14,Completed,Vivaan Shah
+ORD2025000125,2025-01-04,CUST00227,East,Moisturizer,Beauty,1,699.0,699.0,Completed,Anaya Roy
+ORD2025000126,2025-04-11,CUST00076,East,Handbag,Fashion,2,2933.97,5867.94,Completed,Aarav Shah
+ORD2025000127,2025-11-16,CUST00109,East,Tablet,Electronics,2,22238.33,44476.66,Cancelled,Diya Patel
+ORD2025000128,2025-10-24,CUST00037,South,Dry Fruits,Grocery,2,889.45,1778.9,Completed,Vihaan Rao
+ORD2025000129,2025-02-06,CUST00053,West,Sneakers,Fashion,2,1765.31,3530.62,Completed,Sara Khan
+ORD2025000130,2025-02-28,CUST00231,West,Dry Fruits,Grocery,8,299.15,2393.2,Completed,Sara Khan
+ORD2025000131,2025-07-25,CUST00071,East,Sneakers,Fashion,10,2473.32,24733.2,Completed,Anaya Roy
+ORD2025000132,2025-08-30,CUST00129,West,Jacket,Fashion,2,7174.87,14349.74,Returned,Vivaan Shah
+ORD2025000133,2025-12-25,CUST00246,South,Smartwatch,Electronics,1,17848.36,17848.36,Completed,Tara Iyer
+ORD2025000134,2025-10-03,CUST00156,West,Jacket,Fashion,2,8463.95,16927.9,Completed,Arjun Mehta
+ORD2025000135,2025-03-19,CUST00011,North,Dry Fruits,Grocery,6,1233.23,7399.38,Completed,Myra Singh
+ORD2025000136,2025-01-14,CUST00090,East,Mixer Grinder,Home & Kitchen,1,5363.22,5363.22,Completed,Aarav Shah
+ORD2025000137,2025-08-20,CUST00097,East,Dry Fruits,Grocery,1,863.43,863.43,Completed,Anaya Roy
+ORD2025000138,2025-07-22,CUST00070,North,Laptop,Electronics,1,91463.03,91463.03,Completed,Aditi Verma
+ORD2025000139,2025-12-03,CUST00061,East,Cookware Set,Home & Kitchen,1,5947.39,5947.39,Completed,Kabir Mehta
+ORD2025000140,2025-07-30,CUST00126,West,Sneakers,Fashion,2,6518.92,13037.84,Completed,Sara Khan
+ORD2025000141,2025-07-02,CUST00095,West,Moisturizer,Beauty,1,1448.48,1448.48,Completed,Riya Desai
+ORD2025000142,2025-04-21,CUST00074,East,Air Fryer,Home & Kitchen,3,8060.67,24182.01,Completed,Aarav Shah
+ORD2025000143,2025-02-01,CUST00104,North,Vacuum Cleaner,Home & Kitchen,3,17570.64,52711.92,Completed,Myra Singh
+ORD2025000144,2025-11-16,CUST00086,South,Handbag,Fashion,3,5377.11,16131.33,Completed,Vihaan Rao
+ORD2025000145,2025-10-29,CUST00058,East,Shampoo,Beauty,1,376.02,376.02,Completed,Anaya Roy
+ORD2025000146,2025-03-01,CUST00114,South,Sunscreen,Beauty,1,1220.75,1220.75,Completed,Advik Reddy
+ORD2025000147,2025-09-14,CUST00236,North,Headphones,Electronics,3,1766.06,5298.18,Completed,Reyansh Gupta
+ORD2025000148,2025-05-13,CUST00127,North,Cookware Set,Home & Kitchen,3,7462.18,22386.54,Completed,Myra Singh
+ORD2025000149,2025-06-09,CUST00150,East,Perfume,Beauty,2,4350.45,8700.9,Completed,Ishaan Das
+ORD2025000150,2025-11-06,CUST00247,South,Tablet,Electronics,4,11917.38,47669.52,Completed,Saanvi Nair
+ORD2025000151,2025-11-04,CUST00154,East,Shampoo,Beauty,1,664.67,664.67,Completed,Aarav Shah
+ORD2025000152,2025-03-11,CUST00056,South,Water Purifier,Home & Kitchen,4,6132.32,24529.28,Completed,Vihaan Rao
+ORD2025000153,2025-04-23,CUST00100,North,Sunscreen,Beauty,1,1042.61,1042.61,Completed,Aditi Verma
+ORD2025000154,2025-10-27,CUST00122,West,Vacuum Cleaner,Home & Kitchen,1,18185.24,18185.24,Completed,Sara Khan
+ORD2025000155,2025-12-01,CUST00119,East,Jeans,Fashion,2,2426.11,4852.22,Completed,Kabir Mehta
+ORD2025000156,2025-01-29,CUST00038,North,Rice Bag,Grocery,1,1578.13,1578.13,Completed,Dev Kapoor
+ORD2025000157,2025-11-01,CUST00027,East,Smartphone,Electronics,1,14481.46,14481.46,Completed,Diya Patel
+ORD2025000158,2025-06-28,CUST00088,North,Handbag,Fashion,1,2300.36,2300.36,Completed,Myra Singh
+ORD2025000159,2025-08-04,CUST00229,South,Jeans,Fashion,1,1917.69,1917.69,Completed,Tara Iyer
+ORD2025000160,2025-01-28,CUST00180,West,Cooking Oil,Grocery,3,153.12,459.36,Completed,Arjun Mehta
+ORD2025000161,2025-09-06,CUST00211,East,Sunscreen,Beauty,1,682.0,682.0,Completed,Kabir Mehta
+ORD2025000162,2025-09-05,CUST00044,East,Rice Bag,Grocery,2,661.08,1322.16,Cancelled,Anaya Roy
+ORD2025000163,2025-08-30,CUST00104,East,Handbag,Fashion,3,2977.86,8933.58,Cancelled,Kabir Mehta
+ORD2025000164,2025-10-16,CUST00146,East,Sneakers,Fashion,1,3878.15,3878.15,Completed,Diya Patel
+ORD2025000165,2025-12-12,CUST00109,East,Sneakers,Fashion,1,6740.29,6740.29,Completed,Kabir Mehta
+ORD2025000166,2025-11-07,CUST00105,North,Face Serum,Beauty,4,777.16,3108.64,Completed,Reyansh Gupta
+ORD2025000167,2025-09-29,CUST00090,West,Mixer Grinder,Home & Kitchen,3,7788.08,23364.24,Completed,Sara Khan
+ORD2025000168,2025-12-25,CUST00013,South,Laptop,Electronics,2,62929.62,125859.24,Completed,Tara Iyer
+ORD2025000169,2025-09-04,CUST00215,South,Vacuum Cleaner,Home & Kitchen,3,9228.35,27685.05,Completed,Tara Iyer
+ORD2025000170,2025-09-03,CUST00234,South,Tablet,Electronics,1,29105.51,29105.51,Completed,Tara Iyer
+ORD2025000171,2025-07-17,CUST00021,North,Smartwatch,Electronics,1,8392.76,8392.76,Completed,Ira Malhotra
+ORD2025000172,2025-10-08,CUST00104,West,Smartwatch,Electronics,3,5746.64,17239.92,Completed,Sara Khan
+ORD2025000173,2025-01-27,CUST00130,South,Cooking Oil,Grocery,1,512.09,512.09,Completed,Saanvi Nair
+ORD2025000174,2025-07-04,CUST00196,East,Coffee Pack,Grocery,3,296.89,890.67,Completed,Kabir Mehta
+ORD2025000175,2025-06-05,CUST00247,West,Coffee Pack,Grocery,2,450.99,901.98,Completed,Riya Desai
+ORD2025000176,2025-11-30,CUST00105,West,Jeans,Fashion,3,2327.2,6981.6,Completed,Vivaan Shah
+ORD2025000177,2025-01-27,CUST00188,North,Cooking Oil,Grocery,1,442.46,442.46,Completed,Ira Malhotra
+ORD2025000178,2025-08-23,CUST00235,North,Smartphone,Electronics,1,55139.09,55139.09,Completed,Ira Malhotra
+ORD2025000179,2025-03-09,CUST00208,South,Shampoo,Beauty,1,333.08,333.08,Completed,Neel Menon
+ORD2025000180,2025-11-19,CUST00073,South,T-Shirt,Fashion,1,1754.63,1754.63,Completed,Tara Iyer
+ORD2025000181,2025-11-07,CUST00205,West,Perfume,Beauty,3,4423.61,13270.83,Completed,Mira Joshi
+ORD2025000182,2025-03-27,CUST00104,South,Tablet,Electronics,1,48638.91,48638.91,Completed,Advik Reddy
+ORD2025000183,2025-11-15,CUST00005,East,Jacket,Fashion,1,7786.02,7786.02,Completed,Anaya Roy
+ORD2025000184,2025-07-01,CUST00190,South,Rice Bag,Grocery,1,470.26,470.26,Completed,Tara Iyer
+ORD2025000185,2025-12-21,CUST00209,East,Sneakers,Fashion,1,4516.7,4516.7,Completed,Diya Patel
+ORD2025000186,2025-09-24,CUST00086,South,Jeans,Fashion,3,1258.11,3774.33,Completed,Advik Reddy
+ORD2025000187,2025-01-13,CUST00113,West,Smartphone,Electronics,1,54820.73,54820.73,Completed,Mira Joshi
+ORD2025000188,2025-03-15,CUST00092,South,Water Purifier,Home & Kitchen,8,16307.0,130456.0,Cancelled,Vihaan Rao
+ORD2025000189,2025-05-28,CUST00030,East,Water Purifier,Home & Kitchen,1,10373.81,10373.81,Completed,Ishaan Das
+ORD2025000190,2025-03-19,CUST00249,West,Mixer Grinder,Home & Kitchen,2,8028.31,16056.62,Completed,Mira Joshi
+ORD2025000191,2025-02-18,CUST00006,South,Rice Bag,Grocery,1,428.54,428.54,Completed,Saanvi Nair
+ORD2025000192,2025-12-23,CUST00139,East,Cooking Oil,Grocery,1,559.81,559.81,Completed,Anaya Roy
+ORD2025000193,2025-11-14,CUST00004,West,Coffee Pack,Grocery,4,735.2,2940.8,Completed,Arjun Mehta
+ORD2025000194,2025-06-08,CUST00173,East,Cookware Set,Home & Kitchen,6,1288.4,7730.4,Completed,Ishaan Das
+ORD2025000195,2025-03-20,CUST00226,West,Sunscreen,Beauty,4,849.6,3398.4,Completed,Riya Desai
+ORD2025000196,2025-03-08,CUST00161,West,Smartwatch,Electronics,1,14962.37,14962.37,Completed,Mira Joshi
+ORD2025000197,2025-12-01,CUST00152,North,Cookware Set,Home & Kitchen,1,1345.68,1345.68,Completed,Aditi Verma
+ORD2025000198,2025-05-01,CUST00207,West,Tablet,Electronics,2,29514.2,59028.4,Completed,Mira Joshi
+ORD2025000199,2025-01-05,CUST00244,East,Vacuum Cleaner,Home & Kitchen,1,7912.59,7912.59,Completed,Kabir Mehta
+ORD2025000200,2025-05-26,CUST00216,East,Perfume,Beauty,3,3814.62,11443.86,Completed,Kabir Mehta
+ORD2025000201,2025-06-15,CUST00058,South,Vacuum Cleaner,Home & Kitchen,2,5254.87,10509.74,Completed,Neel Menon
+ORD2025000202,2025-08-16,CUST00141,South,Sunscreen,Beauty,2,1229.5,2459.0,Completed,Advik Reddy
+ORD2025000203,2025-05-04,CUST00205,East,Handbag,Fashion,3,5889.43,17668.29,Completed,Kabir Mehta
+ORD2025000204,2025-12-03,CUST00074,East,Dry Fruits,Grocery,2,612.65,1225.3,Completed,Aarav Shah
+ORD2025000205,2025-08-23,CUST00169,East,Jacket,Fashion,1,3924.49,3924.49,Completed,Diya Patel
+ORD2025000206,2025-12-27,CUST00006,South,Vacuum Cleaner,Home & Kitchen,1,14165.06,14165.06,Completed,Neel Menon
+ORD2025000207,2025-05-14,CUST00220,North,Rice Bag,Grocery,2,1363.0,2726.0,Completed,Ira Malhotra
+ORD2025000208,2025-08-26,CUST00154,South,Perfume,Beauty,2,2713.28,5426.56,Completed,Neel Menon
+ORD2025000209,2025-05-14,CUST00186,West,Air Fryer,Home & Kitchen,1,5141.06,5141.06,Completed,Mira Joshi
+ORD2025000210,2025-09-13,CUST00207,North,Snack Box,Grocery,1,157.28,157.28,Completed,Ira Malhotra
+ORD2025000211,2025-09-30,CUST00055,East,Cookware Set,Home & Kitchen,3,7498.45,22495.35,Completed,Kabir Mehta
+ORD2025000212,2025-04-28,CUST00113,North,Dry Fruits,Grocery,3,1137.94,3413.82,Completed,Ira Malhotra
+ORD2025000213,2025-12-09,CUST00215,North,Rice Bag,Grocery,2,1602.42,3204.84,Returned,Aditi Verma
+ORD2025000214,2025-11-09,CUST00042,West,Handbag,Fashion,1,3497.78,3497.78,Completed,Riya Desai
+ORD2025000215,2025-11-23,CUST00206,North,Coffee Pack,Grocery,1,890.22,890.22,Cancelled,Ira Malhotra
+ORD2025000216,2025-03-21,CUST00073,North,Mixer Grinder,Home & Kitchen,2,2387.99,4775.98,Completed,Ira Malhotra
+ORD2025000217,2025-09-20,CUST00144,West,Headphones,Electronics,1,1988.42,1988.42,Completed,Mira Joshi
+ORD2025000218,2025-02-08,CUST00128,East,Smartwatch,Electronics,2,16838.93,33677.86,Completed,Kabir Mehta
+ORD2025000219,2025-02-08,CUST00172,East,Handbag,Fashion,2,6195.46,12390.92,Cancelled,Diya Patel
+ORD2025000220,2025-12-22,CUST00210,South,Sunscreen,Beauty,1,532.48,532.48,Completed,Tara Iyer
+ORD2025000221,2025-02-25,CUST00088,West,Smartwatch,Electronics,1,7360.22,7360.22,Completed,Arjun Mehta
+ORD2025000222,2025-11-12,CUST00043,West,Sneakers,Fashion,1,4050.44,4050.44,Completed,Riya Desai
+ORD2025000223,2025-06-07,CUST00106,North,Snack Box,Grocery,4,328.89,1315.56,Cancelled,Ira Malhotra
+ORD2025000224,2025-04-21,CUST00154,West,Cookware Set,Home & Kitchen,2,2154.3,4308.6,Completed,Arjun Mehta
+ORD2025000225,2025-01-27,CUST00188,West,Rice Bag,Grocery,1,1642.48,1642.48,Completed,Arjun Mehta
+ORD2025000226,2025-09-04,CUST00189,North,Vacuum Cleaner,Home & Kitchen,4,7812.84,31251.36,Completed,Reyansh Gupta
+ORD2025000227,2025-09-21,CUST00085,North,Face Serum,Beauty,1,1625.28,1625.28,Returned,Myra Singh
+ORD2025000228,2025-06-20,CUST00235,North,Handbag,Fashion,1,1089.5,1089.5,Completed,Dev Kapoor
+ORD2025000229,2025-10-23,CUST00021,East,T-Shirt,Fashion,5,357.17,1785.85,Completed,Kabir Mehta
+ORD2025000230,2025-04-28,CUST00030,West,Laptop,Electronics,1,81605.9,81605.9,Completed,Arjun Mehta
+ORD2025000231,2025-07-21,CUST00007,West,Handbag,Fashion,1,2666.29,2666.29,Cancelled,Sara Khan
+ORD2025000232,2025-04-15,CUST00232,North,Perfume,Beauty,2,3777.3,7554.6,Cancelled,Reyansh Gupta
+ORD2025000233,2025-08-01,CUST00046,East,Tablet,Electronics,1,11948.89,11948.89,Completed,Aarav Shah
+ORD2025000234,2025-02-19,CUST00151,East,Dry Fruits,Grocery,2,2102.21,4204.42,Completed,Kabir Mehta
+ORD2025000235,2025-06-23,CUST00204,South,Jacket,Fashion,1,7113.86,7113.86,Completed,Vihaan Rao
+ORD2025000236,2025-07-20,CUST00192,North,Cooking Oil,Grocery,1,803.49,803.49,Returned,Myra Singh
+ORD2025000237,2025-07-23,CUST00238,South,Coffee Pack,Grocery,1,285.08,285.08,Completed,Neel Menon
+ORD2025000238,2025-06-13,CUST00014,West,T-Shirt,Fashion,1,779.56,779.56,Completed,Arjun Mehta
+ORD2025000239,2025-08-23,CUST00102,South,Air Fryer,Home & Kitchen,1,7367.61,7367.61,Completed,Neel Menon
+ORD2025000240,2025-07-06,CUST00127,West,Coffee Pack,Grocery,1,593.62,593.62,Completed,Riya Desai
+ORD2025000241,2025-04-14,CUST00175,North,Headphones,Electronics,4,4054.61,16218.44,Completed,Dev Kapoor
+ORD2025000242,2025-03-20,CUST00156,East,Jacket,Fashion,1,1954.73,1954.73,Completed,Kabir Mehta
+ORD2025000243,2025-08-25,CUST00140,South,Tablet,Electronics,1,23492.89,23492.89,Completed,Saanvi Nair
+ORD2025000244,2025-12-09,CUST00077,West,Rice Bag,Grocery,1,644.55,644.55,Completed,Vivaan Shah
+ORD2025000245,2025-10-02,CUST00027,South,Snack Box,Grocery,1,312.26,312.26,Completed,Advik Reddy
+ORD2025000246,2025-08-22,CUST00108,West,Tablet,Electronics,1,16272.3,16272.3,Completed,Arjun Mehta
+ORD2025000247,2025-12-03,CUST00065,South,Snack Box,Grocery,2,244.04,488.08,Completed,Vihaan Rao
+ORD2025000248,2025-11-25,CUST00139,West,Sneakers,Fashion,1,5149.8,5149.8,Completed,Arjun Mehta
+ORD2025000249,2025-07-04,CUST00200,East,Cooking Oil,Grocery,4,422.76,1691.04,Completed,Ishaan Das
+ORD2025000250,2025-02-09,CUST00139,East,Tablet,Electronics,5,22506.1,112530.5,Completed,Aarav Shah
+ORD2025000251,2025-08-20,CUST00146,North,Laptop,Electronics,1,71780.26,71780.26,Completed,Myra Singh
+ORD2025000252,2025-08-16,CUST00011,East,Sneakers,Fashion,1,6062.72,6062.72,Completed,Anaya Roy
+ORD2025000253,2025-04-12,CUST00162,West,Smartphone,Electronics,1,30216.61,30216.61,Completed,Vivaan Shah
+ORD2025000254,2025-11-07,CUST00110,North,Cookware Set,Home & Kitchen,2,4777.63,9555.26,Completed,Dev Kapoor
+ORD2025000255,2025-11-14,CUST00031,West,Dry Fruits,Grocery,1,2134.1,2134.1,Completed,Arjun Mehta
+ORD2025000256,2025-05-01,CUST00054,East,Smartphone,Electronics,3,38230.89,114692.67,Completed,Anaya Roy
+ORD2025000257,2025-06-24,CUST00196,North,Cooking Oil,Grocery,3,829.64,2488.92,Completed,Aditi Verma
+ORD2025000258,2025-03-13,CUST00230,North,Headphones,Electronics,3,9668.5,29005.5,Completed,Aditi Verma
+ORD2025000259,2025-03-07,CUST00127,North,Headphones,Electronics,2,1363.52,2727.04,Cancelled,Dev Kapoor
+ORD2025000260,2025-04-07,CUST00245,South,Handbag,Fashion,9,3188.77,28698.93,Completed,Saanvi Nair
+ORD2025000261,2025-05-14,CUST00046,East,Cooking Oil,Grocery,1,664.69,664.69,Returned,Diya Patel
+ORD2025000262,2025-04-10,CUST00075,West,Tablet,Electronics,1,49441.9,49441.9,Completed,Mira Joshi
+ORD2025000263,2025-02-25,CUST00233,East,Water Purifier,Home & Kitchen,1,13979.96,13979.96,Completed,Anaya Roy
+ORD2025000264,2025-06-13,CUST00044,South,Moisturizer,Beauty,5,284.54,1422.7,Completed,Vihaan Rao
+ORD2025000265,2025-08-16,CUST00165,North,Shampoo,Beauty,2,586.47,1172.94,Completed,Myra Singh
+ORD2025000266,2025-04-29,CUST00055,East,T-Shirt,Fashion,3,488.97,1466.91,Completed,Kabir Mehta
+ORD2025000267,2025-07-14,CUST00083,North,T-Shirt,Fashion,1,1427.03,1427.03,Completed,Aditi Verma
+ORD2025000268,2025-04-10,CUST00120,East,Air Fryer,Home & Kitchen,6,8830.61,52983.66,Completed,Aarav Shah
+ORD2025000269,2025-09-14,CUST00090,West,Snack Box,Grocery,2,497.89,995.78,Completed,Sara Khan
+ORD2025000270,2025-08-25,CUST00219,North,T-Shirt,Fashion,2,1603.91,3207.82,Completed,Aditi Verma
+ORD2025000271,2025-12-17,CUST00244,North,Air Fryer,Home & Kitchen,6,10103.95,60623.7,Cancelled,Ira Malhotra
+ORD2025000272,2025-01-20,CUST00126,South,Smartphone,Electronics,1,43296.6,43296.6,Returned,Tara Iyer
+ORD2025000273,2025-11-08,CUST00132,North,Tablet,Electronics,1,39691.95,39691.95,Completed,Ira Malhotra
+ORD2025000274,2025-05-05,CUST00014,South,Perfume,Beauty,2,4712.28,9424.56,Completed,Saanvi Nair
+ORD2025000275,2025-01-25,CUST00059,North,Jacket,Fashion,1,8017.9,8017.9,Completed,Aditi Verma
+ORD2025000276,2025-09-09,CUST00010,East,Jacket,Fashion,1,1773.23,1773.23,Completed,Anaya Roy
+ORD2025000277,2025-03-04,CUST00215,East,Jacket,Fashion,1,5671.43,5671.43,Completed,Kabir Mehta
+ORD2025000278,2025-03-06,CUST00057,South,Dry Fruits,Grocery,1,671.73,671.73,Completed,Vihaan Rao
+ORD2025000279,2025-12-24,CUST00086,East,Smartphone,Electronics,4,57179.37,228717.48,Completed,Aarav Shah
+ORD2025000280,2025-03-22,CUST00211,West,Tablet,Electronics,2,35232.7,70465.4,Returned,Mira Joshi
+ORD2025000281,2025-07-19,CUST00179,East,Cookware Set,Home & Kitchen,1,3673.47,3673.47,Completed,Aarav Shah
+ORD2025000282,2025-03-15,CUST00156,West,Jacket,Fashion,1,2910.78,2910.78,Completed,Vivaan Shah
+ORD2025000283,2025-02-15,CUST00010,North,Cooking Oil,Grocery,1,384.44,384.44,Cancelled,Aditi Verma
+ORD2025000284,2025-01-01,CUST00141,East,Handbag,Fashion,2,4781.91,9563.82,Completed,Anaya Roy
+ORD2025000285,2025-01-06,CUST00141,West,Jeans,Fashion,4,1350.98,5403.92,Completed,Arjun Mehta
+ORD2025000286,2025-06-22,CUST00080,South,Face Serum,Beauty,5,432.49,2162.45,Cancelled,Tara Iyer
+ORD2025000287,2025-06-08,CUST00187,East,Tablet,Electronics,1,45297.21,45297.21,Returned,Aarav Shah
+ORD2025000288,2025-01-15,CUST00233,East,Jeans,Fashion,1,2863.13,2863.13,Completed,Diya Patel
+ORD2025000289,2025-05-08,CUST00065,West,T-Shirt,Fashion,1,598.89,598.89,Completed,Vivaan Shah
+ORD2025000290,2025-04-10,CUST00083,South,Jacket,Fashion,2,3692.34,7384.68,Completed,Tara Iyer
+ORD2025000291,2025-07-28,CUST00081,West,Shampoo,Beauty,1,926.82,926.82,Completed,Sara Khan
+ORD2025000292,2025-12-30,CUST00209,North,Vacuum Cleaner,Home & Kitchen,2,16455.51,32911.02,Completed,Reyansh Gupta
+ORD2025000293,2025-09-10,CUST00020,East,Sunscreen,Beauty,2,863.78,1727.56,Completed,Anaya Roy
+ORD2025000294,2025-12-02,CUST00224,North,Mixer Grinder,Home & Kitchen,1,3861.11,3861.11,Completed,Ira Malhotra
+ORD2025000295,2025-03-12,CUST00194,East,Handbag,Fashion,1,2434.93,2434.93,Completed,Ishaan Das
+ORD2025000296,2025-03-20,CUST00121,North,Sneakers,Fashion,1,1449.0,1449.0,Completed,Aditi Verma
+ORD2025000297,2025-10-02,CUST00146,East,Shampoo,Beauty,1,724.64,724.64,Completed,Ishaan Das
+ORD2025000298,2025-04-24,CUST00224,South,Jacket,Fashion,1,1823.81,1823.81,Completed,Advik Reddy
+ORD2025000299,2025-11-06,CUST00193,West,Water Purifier,Home & Kitchen,2,5589.86,11179.72,Completed,Vivaan Shah
+ORD2025000300,2025-06-19,CUST00070,East,Smartphone,Electronics,1,49851.72,49851.72,Completed,Aarav Shah
+ORD2025000301,2025-03-15,CUST00013,West,Cookware Set,Home & Kitchen,1,7162.57,7162.57,Completed,Sara Khan
+ORD2025000302,2025-11-05,CUST00165,East,Sunscreen,Beauty,2,1027.28,2054.56,Completed,Ishaan Das
+ORD2025000303,2025-07-20,CUST00037,East,Smartwatch,Electronics,3,9282.06,27846.18,Completed,Aarav Shah
+ORD2025000304,2025-10-20,CUST00022,North,Moisturizer,Beauty,1,854.77,854.77,Completed,Ira Malhotra
+ORD2025000305,2025-06-15,CUST00246,West,Jacket,Fashion,3,4771.02,14313.06,Completed,Arjun Mehta
+ORD2025000306,2025-02-16,CUST00119,West,Smartwatch,Electronics,5,6856.62,34283.1,Completed,Mira Joshi
+ORD2025000307,2025-09-06,CUST00163,South,Air Fryer,Home & Kitchen,2,8978.0,17956.0,Completed,Vihaan Rao
+ORD2025000308,2025-02-15,CUST00055,East,Jeans,Fashion,2,1963.54,3927.08,Completed,Diya Patel
+ORD2025000309,2025-08-31,CUST00026,West,Water Purifier,Home & Kitchen,1,16566.11,16566.11,Cancelled,Vivaan Shah
+ORD2025000310,2025-06-02,CUST00016,East,Tablet,Electronics,5,45721.04,228605.2,Completed,Diya Patel
+ORD2025000311,2025-10-16,CUST00089,West,Rice Bag,Grocery,1,1792.26,1792.26,Completed,Sara Khan
+ORD2025000312,2025-11-14,CUST00001,West,Cooking Oil,Grocery,4,181.42,725.68,Completed,Vivaan Shah
+ORD2025000313,2025-05-29,CUST00106,East,Smartwatch,Electronics,2,7847.28,15694.56,Completed,Anaya Roy
+ORD2025000314,2025-11-18,CUST00082,East,Vacuum Cleaner,Home & Kitchen,1,6433.42,6433.42,Completed,Ishaan Das
+ORD2025000315,2025-02-10,CUST00132,South,Vacuum Cleaner,Home & Kitchen,1,9690.29,9690.29,Completed,Tara Iyer
+ORD2025000316,2025-02-09,CUST00148,East,Cooking Oil,Grocery,2,344.23,688.46,Completed,Anaya Roy
+ORD2025000317,2025-12-29,CUST00078,South,Dry Fruits,Grocery,2,590.35,1180.7,Completed,Vihaan Rao
+ORD2025000318,2025-07-29,CUST00114,South,Rice Bag,Grocery,1,1434.32,1434.32,Completed,Vihaan Rao
+ORD2025000319,2025-06-14,CUST00020,West,Sunscreen,Beauty,3,735.84,2207.52,Completed,Arjun Mehta
+ORD2025000320,2025-02-26,CUST00076,West,Cooking Oil,Grocery,3,837.01,2511.03,Completed,Arjun Mehta
+ORD2025000321,2025-04-16,CUST00245,South,Mixer Grinder,Home & Kitchen,2,2018.37,4036.74,Completed,Tara Iyer
+ORD2025000322,2025-09-08,CUST00248,South,Laptop,Electronics,1,33492.2,33492.2,Completed,Advik Reddy
+ORD2025000323,2025-10-27,CUST00122,East,Rice Bag,Grocery,1,875.07,875.07,Completed,Kabir Mehta
+ORD2025000324,2025-12-01,CUST00235,South,Moisturizer,Beauty,3,266.4,799.2,Completed,Vihaan Rao
+ORD2025000325,2025-05-29,CUST00126,South,Moisturizer,Beauty,1,530.96,530.96,Completed,Saanvi Nair
+ORD2025000326,2025-06-15,CUST00032,East,Mixer Grinder,Home & Kitchen,4,8406.4,33625.6,Completed,Kabir Mehta
+ORD2025000327,2025-03-01,CUST00217,East,Cookware Set,Home & Kitchen,1,2279.13,2279.13,Completed,Aarav Shah
+ORD2025000328,2025-01-31,CUST00104,North,Smartphone,Electronics,2,20094.59,40189.18,Completed,Aditi Verma
+ORD2025000329,2025-06-09,CUST00154,East,Smartwatch,Electronics,1,10965.07,10965.07,Cancelled,Aarav Shah
+ORD2025000330,2025-07-31,CUST00163,North,Jeans,Fashion,1,2144.09,2144.09,Completed,Reyansh Gupta
+ORD2025000331,2025-02-08,CUST00078,East,Sneakers,Fashion,3,4856.76,14570.28,Completed,Ishaan Das
+ORD2025000332,2025-05-30,CUST00184,North,Cookware Set,Home & Kitchen,2,3386.45,6772.9,Completed,Dev Kapoor
+ORD2025000333,2025-08-23,CUST00126,East,Water Purifier,Home & Kitchen,2,20795.1,41590.2,Completed,Ishaan Das
+ORD2025000334,2025-10-23,CUST00092,East,Moisturizer,Beauty,6,350.94,2105.64,Completed,Diya Patel
+ORD2025000335,2025-12-09,CUST00075,East,Sneakers,Fashion,6,3898.87,23393.22,Completed,Kabir Mehta
+ORD2025000336,2025-05-05,CUST00187,East,Moisturizer,Beauty,3,1150.15,3450.45,Completed,Ishaan Das
+ORD2025000337,2025-05-23,CUST00063,North,Perfume,Beauty,1,4841.18,4841.18,Completed,Reyansh Gupta
+ORD2025000338,2025-11-16,CUST00032,East,Air Fryer,Home & Kitchen,2,7380.5,14761.0,Completed,Anaya Roy
+ORD2025000339,2025-09-11,CUST00221,South,Cookware Set,Home & Kitchen,4,4647.12,18588.48,Completed,Tara Iyer
+ORD2025000340,2025-04-10,CUST00083,North,Sunscreen,Beauty,1,257.44,257.44,Completed,Myra Singh
+ORD2025000341,2025-09-08,CUST00161,West,Rice Bag,Grocery,1,513.99,513.99,Completed,Sara Khan
+ORD2025000342,2025-02-27,CUST00180,South,Mixer Grinder,Home & Kitchen,3,2263.23,6789.69,Completed,Tara Iyer
+ORD2025000343,2025-06-13,CUST00210,North,Coffee Pack,Grocery,2,740.47,1480.94,Completed,Ira Malhotra
+ORD2025000344,2025-04-22,CUST00157,North,Sneakers,Fashion,2,3014.78,6029.56,Completed,Myra Singh
+ORD2025000345,2025-12-29,CUST00177,East,Face Serum,Beauty,7,1661.3,11629.1,Cancelled,Anaya Roy
+ORD2025000346,2025-01-13,CUST00210,North,Vacuum Cleaner,Home & Kitchen,2,4261.57,8523.14,Completed,Reyansh Gupta
+ORD2025000347,2025-11-09,CUST00236,North,Moisturizer,Beauty,1,1400.69,1400.69,Completed,Dev Kapoor
+ORD2025000348,2025-04-13,CUST00012,South,Perfume,Beauty,1,4677.65,4677.65,Completed,Advik Reddy
+ORD2025000349,2025-01-14,CUST00186,West,Smartwatch,Electronics,1,2967.32,2967.32,Completed,Vivaan Shah
+ORD2025000350,2025-08-29,CUST00044,North,Headphones,Electronics,1,968.45,968.45,Completed,Ira Malhotra
+ORD2025000351,2025-09-05,CUST00223,West,T-Shirt,Fashion,3,383.49,1150.47,Completed,Arjun Mehta
+ORD2025000352,2025-02-21,CUST00013,East,Laptop,Electronics,3,97997.67,293993.01,Completed,Ishaan Das
+ORD2025000353,2025-01-14,CUST00062,East,Water Purifier,Home & Kitchen,1,9842.01,9842.01,Completed,Kabir Mehta
+ORD2025000354,2025-02-10,CUST00049,South,Handbag,Fashion,1,3879.99,3879.99,Completed,Vihaan Rao
+ORD2025000355,2025-05-30,CUST00151,North,Shampoo,Beauty,4,473.78,1895.12,Completed,Myra Singh
+ORD2025000356,2025-02-18,CUST00002,West,Sunscreen,Beauty,1,1070.99,1070.99,Completed,Mira Joshi
+ORD2025000357,2025-09-14,CUST00005,North,Laptop,Electronics,2,68089.66,136179.32,Completed,Reyansh Gupta
+ORD2025000358,2025-01-29,CUST00127,East,Face Serum,Beauty,1,1226.29,1226.29,Completed,Anaya Roy
+ORD2025000359,2025-10-15,CUST00243,East,Smartphone,Electronics,2,64389.15,128778.3,Completed,Diya Patel
+ORD2025000360,2025-11-16,CUST00133,North,Cooking Oil,Grocery,1,237.1,237.1,Completed,Reyansh Gupta
+ORD2025000361,2025-09-19,CUST00112,North,Face Serum,Beauty,2,1869.87,3739.74,Completed,Myra Singh
+ORD2025000362,2025-12-11,CUST00165,South,Face Serum,Beauty,1,350.91,350.91,Completed,Neel Menon
+ORD2025000363,2025-12-09,CUST00138,South,Air Fryer,Home & Kitchen,2,8515.31,17030.62,Completed,Advik Reddy
+ORD2025000364,2025-01-17,CUST00097,West,Shampoo,Beauty,1,855.66,855.66,Completed,Vivaan Shah
+ORD2025000365,2025-05-05,CUST00148,South,Headphones,Electronics,1,8216.92,8216.92,Cancelled,Neel Menon
+ORD2025000366,2025-10-05,CUST00001,West,T-Shirt,Fashion,2,1327.51,2655.02,Completed,Riya Desai
+ORD2025000367,2025-05-04,CUST00062,South,Jeans,Fashion,1,1510.22,1510.22,Completed,Tara Iyer
+ORD2025000368,2025-09-27,CUST00169,East,Water Purifier,Home & Kitchen,1,13243.63,13243.63,Completed,Kabir Mehta
+ORD2025000369,2025-10-10,CUST00086,East,Tablet,Electronics,1,23396.4,23396.4,Completed,Ishaan Das
+ORD2025000370,2025-12-30,CUST00014,East,Dry Fruits,Grocery,1,1266.81,1266.81,Completed,Kabir Mehta
+ORD2025000371,2025-05-01,CUST00032,South,Vacuum Cleaner,Home & Kitchen,1,11782.33,11782.33,Completed,Neel Menon
+ORD2025000372,2025-05-07,CUST00217,East,Cooking Oil,Grocery,5,374.98,1874.9,Completed,Aarav Shah
+ORD2025000373,2025-01-09,CUST00083,South,Sneakers,Fashion,1,3124.53,3124.53,Completed,Tara Iyer
+ORD2025000374,2025-04-15,CUST00006,North,Water Purifier,Home & Kitchen,3,10140.78,30422.34,Completed,Aditi Verma
+ORD2025000375,2025-04-13,CUST00183,East,Moisturizer,Beauty,6,679.32,4075.92,Returned,Anaya Roy
+ORD2025000376,2025-06-15,CUST00133,South,Tablet,Electronics,1,14297.54,14297.54,Completed,Vihaan Rao
+ORD2025000377,2025-06-03,CUST00113,East,Snack Box,Grocery,2,579.66,1159.32,Completed,Ishaan Das
+ORD2025000378,2025-11-09,CUST00224,East,Dry Fruits,Grocery,4,1424.13,5696.52,Cancelled,Anaya Roy
+ORD2025000379,2025-10-10,CUST00079,North,Water Purifier,Home & Kitchen,2,7975.05,15950.1,Completed,Aditi Verma
+ORD2025000380,2025-09-23,CUST00144,West,Water Purifier,Home & Kitchen,1,18336.4,18336.4,Completed,Sara Khan
+ORD2025000381,2025-01-02,CUST00187,West,Tablet,Electronics,1,43601.99,43601.99,Completed,Vivaan Shah
+ORD2025000382,2025-06-22,CUST00153,East,Shampoo,Beauty,1,317.15,317.15,Cancelled,Kabir Mehta
+ORD2025000383,2025-09-24,CUST00052,North,Shampoo,Beauty,2,245.0,490.0,Completed,Aditi Verma
+ORD2025000384,2025-03-31,CUST00171,East,Vacuum Cleaner,Home & Kitchen,8,3163.73,25309.84,Completed,Aarav Shah
+ORD2025000385,2025-06-05,CUST00186,East,Laptop,Electronics,5,31874.53,159372.65,Returned,Diya Patel
+ORD2025000386,2025-09-23,CUST00031,North,Laptop,Electronics,1,90504.61,90504.61,Completed,Ira Malhotra
+ORD2025000387,2025-10-18,CUST00042,West,Headphones,Electronics,2,11855.21,23710.42,Returned,Mira Joshi
+ORD2025000388,2025-11-08,CUST00169,North,Shampoo,Beauty,1,157.25,157.25,Completed,Myra Singh
+ORD2025000389,2025-06-06,CUST00030,East,Moisturizer,Beauty,4,1234.7,4938.8,Cancelled,Aarav Shah
+ORD2025000390,2025-05-26,CUST00221,North,Tablet,Electronics,1,11018.21,11018.21,Completed,Dev Kapoor
+ORD2025000391,2025-05-20,CUST00028,South,Cooking Oil,Grocery,5,581.86,2909.3,Completed,Vihaan Rao
+ORD2025000392,2025-09-02,CUST00244,West,Headphones,Electronics,3,9243.65,27730.95,Completed,Vivaan Shah
+ORD2025000393,2025-06-03,CUST00168,West,Vacuum Cleaner,Home & Kitchen,1,9824.88,9824.88,Completed,Riya Desai
+ORD2025000394,2025-05-27,CUST00111,North,Jacket,Fashion,1,1582.01,1582.01,Completed,Aditi Verma
+ORD2025000395,2025-03-03,CUST00068,North,Cooking Oil,Grocery,3,584.25,1752.75,Cancelled,Ira Malhotra
+ORD2025000396,2025-06-24,CUST00087,East,Sunscreen,Beauty,1,1290.19,1290.19,Completed,Ishaan Das
+ORD2025000397,2025-03-28,CUST00188,North,Smartwatch,Electronics,2,5750.69,11501.38,Completed,Dev Kapoor
+ORD2025000398,2025-07-11,CUST00189,East,Smartwatch,Electronics,4,4626.61,18506.44,Completed,Ishaan Das
+ORD2025000399,2025-11-21,CUST00053,North,Mixer Grinder,Home & Kitchen,2,2630.3,5260.6,Completed,Ira Malhotra
+ORD2025000400,2025-10-11,CUST00136,South,Air Fryer,Home & Kitchen,1,9330.18,9330.18,Completed,Vihaan Rao
+ORD2025000401,2025-06-24,CUST00249,North,Moisturizer,Beauty,1,1014.85,1014.85,Completed,Reyansh Gupta
+ORD2025000402,2025-12-23,CUST00065,South,Cooking Oil,Grocery,1,737.97,737.97,Completed,Neel Menon
+ORD2025000403,2025-12-24,CUST00174,West,Air Fryer,Home & Kitchen,6,11407.27,68443.62,Completed,Riya Desai
+ORD2025000404,2025-06-12,CUST00044,South,Shampoo,Beauty,1,860.81,860.81,Completed,Vihaan Rao
+ORD2025000405,2025-10-06,CUST00209,South,T-Shirt,Fashion,1,1508.46,1508.46,Completed,Neel Menon
+ORD2025000406,2025-05-05,CUST00043,South,T-Shirt,Fashion,1,670.15,670.15,Completed,Vihaan Rao
+ORD2025000407,2025-11-17,CUST00075,North,Jeans,Fashion,6,2300.42,13802.52,Completed,Myra Singh
+ORD2025000408,2025-05-17,CUST00115,North,Tablet,Electronics,1,20491.3,20491.3,Cancelled,Dev Kapoor
+ORD2025000409,2025-04-05,CUST00093,North,Face Serum,Beauty,4,893.08,3572.32,Completed,Dev Kapoor
+ORD2025000410,2025-02-18,CUST00043,South,Laptop,Electronics,2,104419.44,208838.88,Completed,Advik Reddy
+ORD2025000411,2025-11-04,CUST00161,South,Smartphone,Electronics,3,47186.17,141558.51,Completed,Vihaan Rao
+ORD2025000412,2025-04-19,CUST00005,West,Water Purifier,Home & Kitchen,6,23529.92,141179.52,Completed,Mira Joshi
+ORD2025000413,2025-10-24,CUST00246,East,Air Fryer,Home & Kitchen,3,7877.58,23632.74,Completed,Ishaan Das
+ORD2025000414,2025-02-01,CUST00014,East,Smartwatch,Electronics,5,10367.72,51838.6,Completed,Ishaan Das
+ORD2025000415,2025-07-02,CUST00084,East,Headphones,Electronics,1,6204.4,6204.4,Completed,Kabir Mehta
+ORD2025000416,2025-06-06,CUST00233,East,Dry Fruits,Grocery,3,459.21,1377.63,Completed,Ishaan Das
+ORD2025000417,2025-06-10,CUST00039,East,Perfume,Beauty,2,1683.51,3367.02,Completed,Anaya Roy
+ORD2025000418,2025-03-03,CUST00019,East,Headphones,Electronics,2,6662.29,13324.58,Completed,Aarav Shah
+ORD2025000419,2025-01-27,CUST00186,South,Vacuum Cleaner,Home & Kitchen,4,4280.11,17120.44,Completed,Tara Iyer
+ORD2025000420,2025-05-07,CUST00019,East,Sneakers,Fashion,6,7068.21,42409.26,Completed,Anaya Roy
+ORD2025000421,2025-06-21,CUST00225,North,Moisturizer,Beauty,2,329.57,659.14,Completed,Ira Malhotra
+ORD2025000422,2025-10-17,CUST00113,West,Snack Box,Grocery,2,208.89,417.78,Completed,Arjun Mehta
+ORD2025000423,2025-06-18,CUST00218,East,Rice Bag,Grocery,1,1436.25,1436.25,Completed,Ishaan Das
+ORD2025000424,2025-03-31,CUST00062,North,Jacket,Fashion,1,2227.01,2227.01,Cancelled,Ira Malhotra
+ORD2025000425,2025-04-06,CUST00036,South,Jeans,Fashion,1,3230.65,3230.65,Completed,Saanvi Nair
+ORD2025000426,2025-08-12,CUST00241,South,Tablet,Electronics,1,38479.44,38479.44,Completed,Neel Menon
+ORD2025000427,2025-06-09,CUST00191,South,Perfume,Beauty,1,843.1,843.1,Completed,Neel Menon
+ORD2025000428,2025-11-25,CUST00228,North,Moisturizer,Beauty,1,1153.18,1153.18,Completed,Dev Kapoor
+ORD2025000429,2025-06-10,CUST00080,North,Laptop,Electronics,3,79793.54,239380.62,Completed,Dev Kapoor
+ORD2025000430,2025-07-26,CUST00102,East,Dry Fruits,Grocery,1,1726.83,1726.83,Cancelled,Aarav Shah
+ORD2025000431,2025-01-24,CUST00145,South,Headphones,Electronics,5,10058.64,50293.2,Completed,Advik Reddy
+ORD2025000432,2025-03-12,CUST00113,North,Coffee Pack,Grocery,2,733.13,1466.26,Completed,Aditi Verma
+ORD2025000433,2025-11-07,CUST00061,West,Face Serum,Beauty,1,1393.04,1393.04,Completed,Mira Joshi
+ORD2025000434,2025-05-06,CUST00094,West,Headphones,Electronics,1,4343.84,4343.84,Completed,Sara Khan
+ORD2025000435,2025-06-03,CUST00153,North,Jeans,Fashion,1,2682.34,2682.34,Completed,Reyansh Gupta
+ORD2025000436,2025-08-04,CUST00010,East,Smartphone,Electronics,6,62590.41,375542.46,Completed,Ishaan Das
+ORD2025000437,2025-01-22,CUST00084,South,Sneakers,Fashion,1,4901.39,4901.39,Completed,Vihaan Rao
+ORD2025000438,2025-07-04,CUST00074,West,Perfume,Beauty,2,3821.72,7643.44,Completed,Riya Desai
+ORD2025000439,2025-05-07,CUST00018,East,Laptop,Electronics,5,63844.5,319222.5,Completed,Ishaan Das
+ORD2025000440,2025-02-24,CUST00031,West,Vacuum Cleaner,Home & Kitchen,6,17366.3,104197.8,Completed,Riya Desai
+ORD2025000441,2025-06-02,CUST00124,South,Perfume,Beauty,1,5488.34,5488.34,Completed,Tara Iyer
+ORD2025000442,2025-06-13,CUST00026,West,Water Purifier,Home & Kitchen,1,8467.2,8467.2,Completed,Arjun Mehta
+ORD2025000443,2025-03-10,CUST00087,North,Tablet,Electronics,1,16501.02,16501.02,Completed,Reyansh Gupta
+ORD2025000444,2025-07-18,CUST00141,South,Sneakers,Fashion,1,4598.46,4598.46,Completed,Vihaan Rao
+ORD2025000445,2025-09-30,CUST00219,East,T-Shirt,Fashion,1,1021.54,1021.54,Completed,Diya Patel
+ORD2025000446,2025-04-08,CUST00025,South,Coffee Pack,Grocery,2,620.11,1240.22,Completed,Vihaan Rao
+ORD2025000447,2025-12-19,CUST00109,West,Vacuum Cleaner,Home & Kitchen,4,3932.41,15729.64,Completed,Arjun Mehta
+ORD2025000448,2025-08-12,CUST00026,North,Moisturizer,Beauty,2,736.2,1472.4,Completed,Myra Singh
+ORD2025000449,2025-10-10,CUST00108,East,Jacket,Fashion,2,5872.34,11744.68,Completed,Ishaan Das
+ORD2025000450,2025-01-26,CUST00121,East,Mixer Grinder,Home & Kitchen,1,5720.78,5720.78,Completed,Ishaan Das
+ORD2025000451,2025-10-08,CUST00200,South,Shampoo,Beauty,3,665.59,1996.77,Completed,Tara Iyer
+ORD2025000452,2025-05-03,CUST00111,South,Face Serum,Beauty,2,1654.42,3308.84,Cancelled,Neel Menon
+ORD2025000453,2025-09-17,CUST00234,South,T-Shirt,Fashion,4,1261.96,5047.84,Cancelled,Tara Iyer
+ORD2025000454,2025-10-21,CUST00035,North,Laptop,Electronics,5,92799.94,463999.7,Completed,Dev Kapoor
+ORD2025000455,2025-04-02,CUST00014,West,Sneakers,Fashion,1,5135.99,5135.99,Completed,Sara Khan
+ORD2025000456,2025-04-05,CUST00002,East,T-Shirt,Fashion,1,1105.8,1105.8,Completed,Diya Patel
+ORD2025000457,2025-01-22,CUST00090,West,Tablet,Electronics,1,33460.25,33460.25,Returned,Mira Joshi
+ORD2025000458,2025-08-09,CUST00049,North,Rice Bag,Grocery,1,406.85,406.85,Returned,Myra Singh
+ORD2025000459,2025-10-10,CUST00023,West,Shampoo,Beauty,5,346.72,1733.6,Completed,Vivaan Shah
+ORD2025000460,2025-05-30,CUST00059,West,Headphones,Electronics,1,6659.62,6659.62,Completed,Vivaan Shah
+ORD2025000461,2025-02-28,CUST00244,East,Dry Fruits,Grocery,3,1952.33,5856.99,Completed,Aarav Shah
+ORD2025000462,2025-04-26,CUST00201,West,Laptop,Electronics,2,83682.23,167364.46,Completed,Vivaan Shah
+ORD2025000463,2025-05-28,CUST00005,East,Coffee Pack,Grocery,1,249.61,249.61,Completed,Kabir Mehta
+ORD2025000464,2025-12-01,CUST00229,East,T-Shirt,Fashion,1,1188.0,1188.0,Completed,Ishaan Das
+ORD2025000465,2025-02-15,CUST00052,East,Tablet,Electronics,2,17313.0,34626.0,Completed,Aarav Shah
+ORD2025000466,2025-05-06,CUST00102,North,Face Serum,Beauty,2,1681.33,3362.66,Completed,Dev Kapoor
+ORD2025000467,2025-08-21,CUST00082,West,Smartwatch,Electronics,1,15152.77,15152.77,Completed,Arjun Mehta
+ORD2025000468,2025-03-28,CUST00102,East,Jeans,Fashion,1,2401.93,2401.93,Completed,Ishaan Das
+ORD2025000469,2025-11-19,CUST00191,North,Smartwatch,Electronics,2,11257.48,22514.96,Completed,Dev Kapoor
+ORD2025000470,2025-11-28,CUST00179,East,Face Serum,Beauty,1,910.25,910.25,Completed,Aarav Shah
+ORD2025000471,2025-05-19,CUST00149,East,Snack Box,Grocery,5,345.44,1727.2,Cancelled,Kabir Mehta
+ORD2025000472,2025-09-30,CUST00157,East,Perfume,Beauty,1,4820.54,4820.54,Completed,Ishaan Das
+ORD2025000473,2025-10-03,CUST00182,West,Sneakers,Fashion,1,5756.92,5756.92,Completed,Sara Khan
+ORD2025000474,2025-09-06,CUST00047,South,Jeans,Fashion,2,2202.85,4405.7,Completed,Tara Iyer
+ORD2025000475,2025-03-10,CUST00099,East,Snack Box,Grocery,2,302.53,605.06,Completed,Ishaan Das
+ORD2025000476,2025-01-19,CUST00027,West,Cooking Oil,Grocery,2,159.3,318.6,Completed,Arjun Mehta
+ORD2025000477,2025-05-07,CUST00177,East,Sunscreen,Beauty,1,340.17,340.17,Completed,Aarav Shah
+ORD2025000478,2025-02-17,CUST00110,West,Laptop,Electronics,9,43828.07,394452.63,Completed,Sara Khan
+ORD2025000479,2025-04-17,CUST00160,North,Cooking Oil,Grocery,2,411.24,822.48,Completed,Aditi Verma
+ORD2025000480,2025-08-21,CUST00142,West,Headphones,Electronics,1,11368.82,11368.82,Completed,Vivaan Shah
+ORD2025000481,2025-08-03,CUST00069,North,Mixer Grinder,Home & Kitchen,1,5184.53,5184.53,Completed,Reyansh Gupta
+ORD2025000482,2025-03-18,CUST00035,South,Face Serum,Beauty,1,707.94,707.94,Completed,Tara Iyer
+ORD2025000483,2025-01-07,CUST00244,South,Air Fryer,Home & Kitchen,2,4610.38,9220.76,Completed,Vihaan Rao
+ORD2025000484,2025-03-24,CUST00074,North,Coffee Pack,Grocery,1,440.5,440.5,Completed,Dev Kapoor
+ORD2025000485,2025-06-16,CUST00028,North,Sneakers,Fashion,2,6339.1,12678.2,Completed,Myra Singh
+ORD2025000486,2025-10-12,CUST00077,South,Vacuum Cleaner,Home & Kitchen,1,10283.51,10283.51,Completed,Tara Iyer
+ORD2025000487,2025-05-14,CUST00226,South,Mixer Grinder,Home & Kitchen,7,6975.79,48830.53,Completed,Saanvi Nair
+ORD2025000488,2025-04-15,CUST00066,West,T-Shirt,Fashion,1,1503.86,1503.86,Completed,Sara Khan
+ORD2025000489,2025-07-21,CUST00247,East,Coffee Pack,Grocery,4,265.33,1061.32,Returned,Diya Patel
+ORD2025000490,2025-01-27,CUST00116,East,Rice Bag,Grocery,1,1193.42,1193.42,Returned,Anaya Roy
+ORD2025000491,2025-03-24,CUST00216,South,Shampoo,Beauty,1,916.05,916.05,Returned,Advik Reddy
+ORD2025000492,2025-01-14,CUST00164,North,Sunscreen,Beauty,3,630.39,1891.17,Completed,Aditi Verma
+ORD2025000493,2025-07-11,CUST00011,West,Coffee Pack,Grocery,2,219.23,438.46,Completed,Riya Desai
+ORD2025000494,2025-06-11,CUST00128,West,Cooking Oil,Grocery,3,840.18,2520.54,Completed,Riya Desai
+ORD2025000495,2025-08-01,CUST00105,West,Water Purifier,Home & Kitchen,1,21847.83,21847.83,Completed,Sara Khan
+ORD2025000496,2025-08-14,CUST00051,South,Sneakers,Fashion,2,4489.49,8978.98,Completed,Neel Menon
+ORD2025000497,2025-05-25,CUST00138,North,Headphones,Electronics,3,6940.46,20821.38,Completed,Ira Malhotra
+ORD2025000498,2025-11-14,CUST00026,South,Cookware Set,Home & Kitchen,2,2297.49,4594.98,Completed,Neel Menon
+ORD2025000499,2025-12-02,CUST00175,West,Sunscreen,Beauty,1,1097.78,1097.78,Completed,Riya Desai
+ORD2025000500,2025-02-10,CUST00206,West,Handbag,Fashion,2,3591.88,7183.76,Completed,Sara Khan
+ORD2025000501,2025-12-02,CUST00024,East,Headphones,Electronics,2,1082.82,2165.64,Completed,Diya Patel
+ORD2025000502,2025-03-13,CUST00120,South,Cooking Oil,Grocery,5,652.75,3263.75,Completed,Vihaan Rao
+ORD2025000503,2025-04-01,CUST00164,North,Shampoo,Beauty,1,908.91,908.91,Cancelled,Dev Kapoor
+ORD2025000504,2025-07-13,CUST00016,North,Shampoo,Beauty,1,808.19,808.19,Completed,Reyansh Gupta
+ORD2025000505,2025-01-11,CUST00098,West,Water Purifier,Home & Kitchen,3,10628.17,31884.51,Completed,Vivaan Shah
+ORD2025000506,2025-05-13,CUST00065,West,Jeans,Fashion,2,943.03,1886.06,Completed,Arjun Mehta
+ORD2025000507,2025-03-13,CUST00010,South,Handbag,Fashion,3,6154.04,18462.12,Completed,Saanvi Nair
+ORD2025000508,2025-06-26,CUST00202,West,Water Purifier,Home & Kitchen,1,22835.66,22835.66,Completed,Arjun Mehta
+ORD2025000509,2025-10-25,CUST00112,North,Vacuum Cleaner,Home & Kitchen,1,13115.89,13115.89,Completed,Aditi Verma
+ORD2025000510,2025-12-04,CUST00188,East,Cookware Set,Home & Kitchen,3,5139.29,15417.87,Completed,Aarav Shah
+ORD2025000511,2025-03-19,CUST00147,West,Shampoo,Beauty,1,503.96,503.96,Completed,Vivaan Shah
+ORD2025000512,2025-07-18,CUST00219,South,Cooking Oil,Grocery,1,447.42,447.42,Completed,Tara Iyer
+ORD2025000513,2025-06-23,CUST00250,East,Perfume,Beauty,2,1097.24,2194.48,Cancelled,Diya Patel
+ORD2025000514,2025-06-01,CUST00151,East,Shampoo,Beauty,3,200.3,600.9,Completed,Aarav Shah
+ORD2025000515,2025-08-19,CUST00089,South,Shampoo,Beauty,4,313.17,1252.68,Completed,Tara Iyer
+ORD2025000516,2025-12-28,CUST00106,West,Tablet,Electronics,1,43138.91,43138.91,Completed,Mira Joshi
+ORD2025000517,2025-05-28,CUST00207,West,Sunscreen,Beauty,1,343.33,343.33,Completed,Mira Joshi
+ORD2025000518,2025-01-24,CUST00107,North,Smartphone,Electronics,5,21695.12,108475.6,Completed,Reyansh Gupta
+ORD2025000519,2025-12-01,CUST00130,East,Sneakers,Fashion,1,4656.27,4656.27,Completed,Aarav Shah
+ORD2025000520,2025-12-07,CUST00049,East,Sneakers,Fashion,1,2555.33,2555.33,Completed,Aarav Shah
+ORD2025000521,2025-04-28,CUST00248,East,Vacuum Cleaner,Home & Kitchen,1,6100.93,6100.93,Completed,Anaya Roy
+ORD2025000522,2025-07-03,CUST00163,East,Smartwatch,Electronics,2,10794.72,21589.44,Completed,Aarav Shah
+ORD2025000523,2025-11-11,CUST00083,East,Smartphone,Electronics,4,29613.22,118452.88,Completed,Diya Patel
+ORD2025000524,2025-07-03,CUST00147,North,Face Serum,Beauty,3,1471.01,4413.03,Cancelled,Myra Singh
+ORD2025000525,2025-06-25,CUST00101,West,Cookware Set,Home & Kitchen,2,6920.56,13841.12,Completed,Vivaan Shah
+ORD2025000526,2025-12-03,CUST00039,East,Mixer Grinder,Home & Kitchen,1,2811.65,2811.65,Cancelled,Anaya Roy
+ORD2025000527,2025-10-30,CUST00219,East,Shampoo,Beauty,1,878.15,878.15,Completed,Diya Patel
+ORD2025000528,2025-07-05,CUST00222,West,Smartphone,Electronics,1,59539.44,59539.44,Completed,Sara Khan
+ORD2025000529,2025-02-28,CUST00209,South,Face Serum,Beauty,1,1866.72,1866.72,Completed,Neel Menon
+ORD2025000530,2025-06-10,CUST00093,West,Moisturizer,Beauty,1,1065.36,1065.36,Cancelled,Mira Joshi
+ORD2025000531,2025-09-04,CUST00065,East,T-Shirt,Fashion,1,1229.84,1229.84,Completed,Anaya Roy
+ORD2025000532,2025-04-10,CUST00013,East,Smartphone,Electronics,1,44795.91,44795.91,Completed,Kabir Mehta
+ORD2025000533,2025-07-16,CUST00183,West,Tablet,Electronics,2,37000.81,74001.62,Completed,Sara Khan
+ORD2025000534,2025-08-29,CUST00082,East,Mixer Grinder,Home & Kitchen,2,1910.43,3820.86,Completed,Diya Patel
+ORD2025000535,2025-02-01,CUST00224,South,Handbag,Fashion,1,6256.94,6256.94,Completed,Neel Menon
+ORD2025000536,2025-07-27,CUST00218,South,Smartphone,Electronics,2,41793.81,83587.62,Completed,Tara Iyer
+ORD2025000537,2025-09-27,CUST00033,West,T-Shirt,Fashion,3,1471.98,4415.94,Completed,Arjun Mehta
+ORD2025000538,2025-03-20,CUST00230,South,Smartphone,Electronics,3,30127.78,90383.34,Completed,Saanvi Nair
+ORD2025000539,2025-07-20,CUST00036,West,Jacket,Fashion,3,1592.98,4778.94,Completed,Sara Khan
+ORD2025000540,2025-09-16,CUST00123,East,Smartwatch,Electronics,1,9910.62,9910.62,Completed,Anaya Roy
+ORD2025000541,2025-01-17,CUST00119,South,Rice Bag,Grocery,3,1036.14,3108.42,Completed,Neel Menon
+ORD2025000542,2025-08-24,CUST00240,South,Laptop,Electronics,1,63833.12,63833.12,Completed,Neel Menon
+ORD2025000543,2025-04-05,CUST00165,West,Smartphone,Electronics,1,28024.16,28024.16,Completed,Riya Desai
+ORD2025000544,2025-05-26,CUST00219,North,Headphones,Electronics,1,3523.03,3523.03,Cancelled,Myra Singh
+ORD2025000545,2025-08-25,CUST00149,East,Shampoo,Beauty,1,557.86,557.86,Completed,Ishaan Das
+ORD2025000546,2025-01-02,CUST00207,North,Headphones,Electronics,1,4940.64,4940.64,Completed,Reyansh Gupta
+ORD2025000547,2025-01-07,CUST00214,North,Jacket,Fashion,1,8774.49,8774.49,Completed,Myra Singh
+ORD2025000548,2025-06-13,CUST00215,North,Handbag,Fashion,3,1702.98,5108.94,Completed,Ira Malhotra
+ORD2025000549,2025-12-13,CUST00103,North,Sneakers,Fashion,1,3213.89,3213.89,Completed,Reyansh Gupta
+ORD2025000550,2025-01-03,CUST00096,North,Coffee Pack,Grocery,1,406.35,406.35,Completed,Reyansh Gupta
+ORD2025000551,2025-10-15,CUST00247,North,Shampoo,Beauty,1,570.95,570.95,Returned,Reyansh Gupta
+ORD2025000552,2025-01-28,CUST00190,South,Vacuum Cleaner,Home & Kitchen,1,12486.32,12486.32,Completed,Vihaan Rao
+ORD2025000553,2025-06-28,CUST00230,East,Sunscreen,Beauty,1,900.99,900.99,Completed,Anaya Roy
+ORD2025000554,2025-06-07,CUST00145,West,Cookware Set,Home & Kitchen,1,7170.01,7170.01,Completed,Arjun Mehta
+ORD2025000555,2025-06-20,CUST00233,West,Sunscreen,Beauty,1,499.45,499.45,Completed,Arjun Mehta
+ORD2025000556,2025-01-30,CUST00180,North,T-Shirt,Fashion,3,1338.85,4016.55,Completed,Ira Malhotra
+ORD2025000557,2025-10-03,CUST00186,East,Snack Box,Grocery,5,113.77,568.85,Completed,Diya Patel
+ORD2025000558,2025-04-11,CUST00045,West,Perfume,Beauty,2,1811.94,3623.88,Cancelled,Arjun Mehta
+ORD2025000559,2025-10-09,CUST00142,South,Snack Box,Grocery,2,355.05,710.1,Completed,Neel Menon
+ORD2025000560,2025-08-28,CUST00183,East,Moisturizer,Beauty,4,194.94,779.76,Completed,Aarav Shah
+ORD2025000561,2025-07-21,CUST00191,North,Jeans,Fashion,10,2467.33,24673.3,Returned,Reyansh Gupta
+ORD2025000562,2025-04-23,CUST00240,North,Laptop,Electronics,2,83621.47,167242.94,Completed,Myra Singh
+ORD2025000563,2025-08-27,CUST00082,West,Jeans,Fashion,4,2815.92,11263.68,Completed,Sara Khan
+ORD2025000564,2025-12-31,CUST00076,East,Tablet,Electronics,4,29696.13,118784.52,Completed,Ishaan Das
+ORD2025000565,2025-12-03,CUST00243,East,Sunscreen,Beauty,3,856.42,2569.26,Completed,Aarav Shah
+ORD2025000566,2025-12-01,CUST00247,West,Water Purifier,Home & Kitchen,1,12827.21,12827.21,Completed,Mira Joshi
+ORD2025000567,2025-03-22,CUST00045,East,Vacuum Cleaner,Home & Kitchen,1,3783.81,3783.81,Completed,Aarav Shah
+ORD2025000568,2025-08-02,CUST00095,East,Cookware Set,Home & Kitchen,1,1559.68,1559.68,Completed,Ishaan Das
+ORD2025000569,2025-05-26,CUST00238,East,Snack Box,Grocery,1,460.25,460.25,Cancelled,Kabir Mehta
+ORD2025000570,2025-12-19,CUST00050,East,Handbag,Fashion,2,6474.22,12948.44,Completed,Diya Patel
+ORD2025000571,2025-12-13,CUST00196,South,Face Serum,Beauty,1,280.82,280.82,Completed,Vihaan Rao
+ORD2025000572,2025-11-13,CUST00029,North,Jeans,Fashion,2,2305.03,4610.06,Completed,Dev Kapoor
+ORD2025000573,2025-03-01,CUST00045,East,Cookware Set,Home & Kitchen,2,5856.66,11713.32,Completed,Ishaan Das
+ORD2025000574,2025-04-27,CUST00197,North,Tablet,Electronics,3,42724.54,128173.62,Completed,Myra Singh
+ORD2025000575,2025-09-17,CUST00152,East,Smartphone,Electronics,1,39531.47,39531.47,Completed,Ishaan Das
+ORD2025000576,2025-10-01,CUST00139,West,Air Fryer,Home & Kitchen,1,10009.12,10009.12,Completed,Sara Khan
+ORD2025000577,2025-05-08,CUST00215,East,Sunscreen,Beauty,3,960.33,2880.99,Completed,Anaya Roy
+ORD2025000578,2025-02-19,CUST00077,East,Jacket,Fashion,3,7942.25,23826.75,Completed,Ishaan Das
+ORD2025000579,2025-02-19,CUST00126,East,Face Serum,Beauty,9,488.46,4396.14,Completed,Ishaan Das
+ORD2025000580,2025-09-07,CUST00153,West,Smartwatch,Electronics,4,16782.01,67128.04,Completed,Mira Joshi
+ORD2025000581,2025-06-15,CUST00185,West,Laptop,Electronics,4,30133.43,120533.72,Completed,Arjun Mehta
+ORD2025000582,2025-06-29,CUST00084,West,Shampoo,Beauty,1,814.05,814.05,Completed,Sara Khan
+ORD2025000583,2025-10-25,CUST00159,North,Headphones,Electronics,1,1567.17,1567.17,Completed,Aditi Verma
+ORD2025000584,2025-01-07,CUST00113,North,Headphones,Electronics,1,2899.3,2899.3,Completed,Dev Kapoor
+ORD2025000585,2025-10-03,CUST00136,North,Jacket,Fashion,2,1529.21,3058.42,Completed,Reyansh Gupta
+ORD2025000586,2025-04-11,CUST00216,North,Shampoo,Beauty,5,489.56,2447.8,Cancelled,Aditi Verma
+ORD2025000587,2025-12-06,CUST00099,North,Snack Box,Grocery,1,283.9,283.9,Completed,Aditi Verma
+ORD2025000588,2025-12-15,CUST00168,West,Smartphone,Electronics,2,18295.6,36591.2,Completed,Riya Desai
+ORD2025000589,2025-07-03,CUST00236,East,Moisturizer,Beauty,1,804.08,804.08,Completed,Ishaan Das
+ORD2025000590,2025-04-26,CUST00191,West,Face Serum,Beauty,1,1034.62,1034.62,Completed,Arjun Mehta
+ORD2025000591,2025-03-27,CUST00248,East,Perfume,Beauty,1,4338.31,4338.31,Completed,Aarav Shah
+ORD2025000592,2025-03-08,CUST00146,South,Shampoo,Beauty,1,861.3,861.3,Completed,Tara Iyer
+ORD2025000593,2025-12-31,CUST00071,West,Air Fryer,Home & Kitchen,5,10351.96,51759.8,Completed,Arjun Mehta
+ORD2025000594,2025-03-10,CUST00248,South,Face Serum,Beauty,1,492.6,492.6,Completed,Advik Reddy
+ORD2025000595,2025-06-12,CUST00162,South,Cookware Set,Home & Kitchen,3,2849.58,8548.74,Completed,Tara Iyer
+ORD2025000596,2025-06-24,CUST00061,West,Face Serum,Beauty,2,2030.97,4061.94,Completed,Sara Khan
+ORD2025000597,2025-09-05,CUST00080,South,Jacket,Fashion,1,2165.51,2165.51,Completed,Advik Reddy
+ORD2025000598,2025-11-04,CUST00066,West,Dry Fruits,Grocery,1,1043.37,1043.37,Completed,Arjun Mehta
+ORD2025000599,2025-07-23,CUST00209,East,Snack Box,Grocery,3,618.38,1855.14,Completed,Kabir Mehta
+ORD2025000600,2025-10-04,CUST00024,East,Dry Fruits,Grocery,1,2103.8,2103.8,Cancelled,Diya Patel
+ORD2025000601,2025-07-26,CUST00185,East,Cooking Oil,Grocery,4,440.74,1762.96,Completed,Ishaan Das
+ORD2025000602,2025-06-09,CUST00139,South,Dry Fruits,Grocery,1,1551.42,1551.42,Completed,Advik Reddy
+ORD2025000603,2025-02-27,CUST00019,West,Snack Box,Grocery,2,351.21,702.42,Completed,Arjun Mehta
+ORD2025000604,2025-03-18,CUST00154,West,Laptop,Electronics,3,89783.76,269351.28,Completed,Arjun Mehta
+ORD2025000605,2025-06-07,CUST00189,West,Face Serum,Beauty,1,311.58,311.58,Cancelled,Arjun Mehta
+ORD2025000606,2025-01-17,CUST00182,West,Handbag,Fashion,1,1536.11,1536.11,Completed,Arjun Mehta
+ORD2025000607,2025-04-26,CUST00133,South,Mixer Grinder,Home & Kitchen,6,5915.13,35490.78,Completed,Tara Iyer
+ORD2025000608,2025-06-18,CUST00084,South,Sneakers,Fashion,1,2665.08,2665.08,Completed,Advik Reddy
+ORD2025000609,2025-06-22,CUST00041,East,Shampoo,Beauty,1,672.82,672.82,Cancelled,Anaya Roy
+ORD2025000610,2025-10-25,CUST00004,North,Face Serum,Beauty,1,934.88,934.88,Completed,Ira Malhotra
+ORD2025000611,2025-12-20,CUST00090,West,Perfume,Beauty,1,4933.23,4933.23,Completed,Vivaan Shah
+ORD2025000612,2025-09-24,CUST00159,East,T-Shirt,Fashion,3,1528.71,4586.13,Completed,Anaya Roy
+ORD2025000613,2025-01-30,CUST00010,South,Dry Fruits,Grocery,3,1211.03,3633.09,Completed,Neel Menon
+ORD2025000614,2025-05-30,CUST00250,East,Cookware Set,Home & Kitchen,1,6001.11,6001.11,Completed,Anaya Roy
+ORD2025000615,2025-09-24,CUST00147,East,Coffee Pack,Grocery,3,388.78,1166.34,Completed,Anaya Roy
+ORD2025000616,2025-08-06,CUST00074,East,Coffee Pack,Grocery,1,560.58,560.58,Completed,Ishaan Das
+ORD2025000617,2025-06-17,CUST00241,West,Cookware Set,Home & Kitchen,1,2203.38,2203.38,Completed,Vivaan Shah
+ORD2025000618,2025-06-09,CUST00046,North,Water Purifier,Home & Kitchen,2,21426.39,42852.78,Cancelled,Aditi Verma
+ORD2025000619,2025-05-29,CUST00240,West,Smartphone,Electronics,8,55091.79,440734.32,Completed,Vivaan Shah
+ORD2025000620,2025-07-31,CUST00071,East,Tablet,Electronics,1,45890.29,45890.29,Completed,Anaya Roy
+ORD2025000621,2025-03-07,CUST00095,East,Jeans,Fashion,1,3169.07,3169.07,Cancelled,Ishaan Das
+ORD2025000622,2025-07-08,CUST00107,South,T-Shirt,Fashion,2,1739.35,3478.7,Completed,Advik Reddy
+ORD2025000623,2025-03-17,CUST00249,South,Tablet,Electronics,3,17590.12,52770.36,Completed,Tara Iyer
+ORD2025000624,2025-09-06,CUST00063,South,T-Shirt,Fashion,1,1697.67,1697.67,Completed,Vihaan Rao
+ORD2025000625,2025-11-12,CUST00244,North,Rice Bag,Grocery,1,1135.38,1135.38,Returned,Dev Kapoor
+ORD2025000626,2025-07-05,CUST00087,North,Vacuum Cleaner,Home & Kitchen,3,11027.41,33082.23,Completed,Dev Kapoor
+ORD2025000627,2025-05-22,CUST00072,South,Water Purifier,Home & Kitchen,1,15866.92,15866.92,Completed,Advik Reddy
+ORD2025000628,2025-12-10,CUST00160,North,Water Purifier,Home & Kitchen,1,11838.14,11838.14,Completed,Dev Kapoor
+ORD2025000629,2025-08-29,CUST00174,West,Jeans,Fashion,1,1578.38,1578.38,Completed,Mira Joshi
+ORD2025000630,2025-06-06,CUST00087,West,Mixer Grinder,Home & Kitchen,1,3416.81,3416.81,Cancelled,Mira Joshi
+ORD2025000631,2025-01-11,CUST00034,West,Rice Bag,Grocery,1,377.76,377.76,Completed,Arjun Mehta
+ORD2025000632,2025-01-06,CUST00100,East,Vacuum Cleaner,Home & Kitchen,4,12434.73,49738.92,Completed,Anaya Roy
+ORD2025000633,2025-03-22,CUST00136,East,T-Shirt,Fashion,2,1631.53,3263.06,Completed,Diya Patel
+ORD2025000634,2025-03-28,CUST00011,North,Vacuum Cleaner,Home & Kitchen,2,14972.89,29945.78,Completed,Reyansh Gupta
+ORD2025000635,2025-09-21,CUST00020,South,Headphones,Electronics,7,6587.02,46109.14,Completed,Advik Reddy
+ORD2025000636,2025-07-02,CUST00230,East,Rice Bag,Grocery,1,914.32,914.32,Completed,Diya Patel
+ORD2025000637,2025-12-31,CUST00009,East,Mixer Grinder,Home & Kitchen,1,4911.49,4911.49,Completed,Diya Patel
+ORD2025000638,2025-07-17,CUST00102,East,Cookware Set,Home & Kitchen,4,2281.23,9124.92,Completed,Diya Patel
+ORD2025000639,2025-11-26,CUST00191,South,Coffee Pack,Grocery,1,813.66,813.66,Completed,Saanvi Nair
+ORD2025000640,2025-07-21,CUST00083,West,Shampoo,Beauty,3,284.66,853.98,Completed,Mira Joshi
+ORD2025000641,2025-05-11,CUST00124,West,Dry Fruits,Grocery,3,1647.41,4942.23,Completed,Mira Joshi
+ORD2025000642,2025-09-18,CUST00022,East,Face Serum,Beauty,1,1731.97,1731.97,Completed,Anaya Roy
+ORD2025000643,2025-06-14,CUST00199,South,Sunscreen,Beauty,1,823.85,823.85,Completed,Saanvi Nair
+ORD2025000644,2025-04-11,CUST00159,West,Sneakers,Fashion,1,6636.44,6636.44,Completed,Sara Khan
+ORD2025000645,2025-06-22,CUST00213,South,Coffee Pack,Grocery,1,404.11,404.11,Completed,Advik Reddy
+ORD2025000646,2025-08-31,CUST00216,North,Air Fryer,Home & Kitchen,1,12756.98,12756.98,Completed,Dev Kapoor
+ORD2025000647,2025-05-18,CUST00088,East,Jeans,Fashion,1,2769.14,2769.14,Completed,Aarav Shah
+ORD2025000648,2025-09-14,CUST00011,South,Jacket,Fashion,3,7490.62,22471.86,Completed,Vihaan Rao
+ORD2025000649,2025-12-24,CUST00087,North,Moisturizer,Beauty,4,1113.64,4454.56,Completed,Ira Malhotra
+ORD2025000650,2025-05-31,CUST00037,North,Moisturizer,Beauty,3,1377.2,4131.6,Completed,Reyansh Gupta
+ORD2025000651,2025-04-18,CUST00134,East,T-Shirt,Fashion,1,1789.64,1789.64,Completed,Kabir Mehta
+ORD2025000652,2025-05-27,CUST00037,South,Coffee Pack,Grocery,1,503.53,503.53,Completed,Vihaan Rao
+ORD2025000653,2025-11-02,CUST00231,South,Mixer Grinder,Home & Kitchen,1,7253.24,7253.24,Completed,Advik Reddy
+ORD2025000654,2025-03-07,CUST00151,West,Sunscreen,Beauty,1,1013.93,1013.93,Completed,Arjun Mehta
+ORD2025000655,2025-12-22,CUST00064,East,T-Shirt,Fashion,5,978.76,4893.8,Completed,Anaya Roy
+ORD2025000656,2025-06-01,CUST00231,South,Jeans,Fashion,1,3302.69,3302.69,Completed,Saanvi Nair
+ORD2025000657,2025-11-04,CUST00193,South,Snack Box,Grocery,1,316.93,316.93,Completed,Saanvi Nair
+ORD2025000658,2025-10-15,CUST00110,North,Snack Box,Grocery,3,411.01,1233.03,Completed,Ira Malhotra
+ORD2025000659,2025-10-14,CUST00037,North,Tablet,Electronics,1,12449.58,12449.58,Completed,Ira Malhotra
+ORD2025000660,2025-11-28,CUST00086,East,Air Fryer,Home & Kitchen,1,5870.64,5870.64,Completed,Anaya Roy
+ORD2025000661,2025-03-09,CUST00147,East,Smartwatch,Electronics,1,15371.49,15371.49,Completed,Diya Patel
+ORD2025000662,2025-08-05,CUST00192,South,Dry Fruits,Grocery,2,1023.28,2046.56,Completed,Tara Iyer
+ORD2025000663,2025-02-06,CUST00066,West,Smartphone,Electronics,3,31068.71,93206.13,Completed,Sara Khan
+ORD2025000664,2025-04-20,CUST00186,West,Water Purifier,Home & Kitchen,1,10050.65,10050.65,Completed,Vivaan Shah
+ORD2025000665,2025-01-15,CUST00071,North,Sneakers,Fashion,4,4297.15,17188.6,Completed,Myra Singh
+ORD2025000666,2025-09-07,CUST00062,East,Cooking Oil,Grocery,3,748.54,2245.62,Completed,Diya Patel
+ORD2025000667,2025-08-10,CUST00112,East,Jacket,Fashion,3,8213.73,24641.19,Completed,Diya Patel
+ORD2025000668,2025-09-28,CUST00041,East,Perfume,Beauty,1,850.57,850.57,Completed,Anaya Roy
+ORD2025000669,2025-03-06,CUST00102,West,Sunscreen,Beauty,1,823.8,823.8,Completed,Arjun Mehta
+ORD2025000670,2025-05-02,CUST00090,West,Smartwatch,Electronics,4,9210.01,36840.04,Completed,Mira Joshi
+ORD2025000671,2025-09-04,CUST00071,East,Perfume,Beauty,1,3571.41,3571.41,Returned,Diya Patel
+ORD2025000672,2025-10-29,CUST00194,West,Rice Bag,Grocery,2,943.28,1886.56,Completed,Riya Desai
+ORD2025000673,2025-11-20,CUST00083,West,Cooking Oil,Grocery,3,430.94,1292.82,Returned,Sara Khan
+ORD2025000674,2025-01-27,CUST00174,North,Smartwatch,Electronics,1,9286.03,9286.03,Completed,Myra Singh
+ORD2025000675,2025-05-27,CUST00181,North,Dry Fruits,Grocery,3,1384.9,4154.7,Completed,Myra Singh
+ORD2025000676,2025-01-04,CUST00167,South,Snack Box,Grocery,5,375.54,1877.7,Completed,Advik Reddy
+ORD2025000677,2025-10-26,CUST00068,South,T-Shirt,Fashion,2,1007.69,2015.38,Completed,Neel Menon
+ORD2025000678,2025-02-14,CUST00208,West,Headphones,Electronics,1,9941.54,9941.54,Returned,Mira Joshi
+ORD2025000679,2025-10-28,CUST00060,South,Handbag,Fashion,4,5024.76,20099.04,Completed,Vihaan Rao
+ORD2025000680,2025-02-26,CUST00070,North,Sunscreen,Beauty,2,562.34,1124.68,Cancelled,Aditi Verma
+ORD2025000681,2025-01-06,CUST00219,East,Snack Box,Grocery,3,540.32,1620.96,Completed,Diya Patel
+ORD2025000682,2025-11-17,CUST00085,West,Smartphone,Electronics,3,56804.44,170413.32,Completed,Vivaan Shah
+ORD2025000683,2025-06-10,CUST00175,North,Face Serum,Beauty,3,549.31,1647.93,Completed,Myra Singh
+ORD2025000684,2025-06-05,CUST00011,South,Perfume,Beauty,1,3413.41,3413.41,Completed,Saanvi Nair
+ORD2025000685,2025-08-25,CUST00154,West,Laptop,Electronics,1,51395.58,51395.58,Cancelled,Arjun Mehta
+ORD2025000686,2025-04-11,CUST00218,East,Sunscreen,Beauty,1,1007.87,1007.87,Completed,Diya Patel
+ORD2025000687,2025-09-10,CUST00178,East,Sneakers,Fashion,2,2704.35,5408.7,Completed,Anaya Roy
+ORD2025000688,2025-06-06,CUST00146,East,Sneakers,Fashion,2,5429.84,10859.68,Completed,Kabir Mehta
+ORD2025000689,2025-04-10,CUST00213,North,Handbag,Fashion,2,2179.72,4359.44,Completed,Aditi Verma
+ORD2025000690,2025-05-25,CUST00075,North,Coffee Pack,Grocery,1,573.58,573.58,Completed,Ira Malhotra
+ORD2025000691,2025-01-03,CUST00095,West,Perfume,Beauty,3,5243.23,15729.69,Completed,Riya Desai
+ORD2025000692,2025-04-21,CUST00018,North,Snack Box,Grocery,4,309.72,1238.88,Completed,Myra Singh
+ORD2025000693,2025-08-04,CUST00175,South,Perfume,Beauty,1,4878.69,4878.69,Completed,Tara Iyer
+ORD2025000694,2025-02-20,CUST00181,South,Shampoo,Beauty,3,939.16,2817.48,Completed,Neel Menon
+ORD2025000695,2025-02-13,CUST00188,East,Smartphone,Electronics,2,57991.65,115983.3,Completed,Ishaan Das
+ORD2025000696,2025-08-28,CUST00188,North,Cookware Set,Home & Kitchen,2,1994.72,3989.44,Completed,Reyansh Gupta
+ORD2025000697,2025-06-06,CUST00032,South,Rice Bag,Grocery,1,1520.47,1520.47,Completed,Tara Iyer
+ORD2025000698,2025-02-19,CUST00167,South,T-Shirt,Fashion,3,347.26,1041.78,Completed,Vihaan Rao
+ORD2025000699,2025-09-30,CUST00191,West,Laptop,Electronics,5,60250.75,301253.75,Completed,Sara Khan
+ORD2025000700,2025-10-11,CUST00051,West,Tablet,Electronics,2,44570.8,89141.6,Completed,Arjun Mehta
+ORD2025000701,2025-01-13,CUST00120,South,Jeans,Fashion,4,2659.32,10637.28,Completed,Tara Iyer
+ORD2025000702,2025-03-15,CUST00229,East,Coffee Pack,Grocery,7,590.21,4131.47,Completed,Ishaan Das
+ORD2025000703,2025-05-16,CUST00104,North,Smartwatch,Electronics,1,7899.76,7899.76,Completed,Myra Singh
+ORD2025000704,2025-09-24,CUST00189,East,Smartphone,Electronics,2,54488.63,108977.26,Completed,Ishaan Das
+ORD2025000705,2025-01-28,CUST00133,South,Tablet,Electronics,1,37801.45,37801.45,Completed,Vihaan Rao
+ORD2025000706,2025-10-22,CUST00165,East,Handbag,Fashion,7,3416.75,23917.25,Completed,Aarav Shah
+ORD2025000707,2025-04-27,CUST00157,East,Tablet,Electronics,1,45484.34,45484.34,Completed,Ishaan Das
+ORD2025000708,2025-02-15,CUST00163,West,Handbag,Fashion,1,2033.7,2033.7,Completed,Vivaan Shah
+ORD2025000709,2025-11-12,CUST00195,East,Jeans,Fashion,4,1259.23,5036.92,Completed,Kabir Mehta
+ORD2025000710,2025-02-01,CUST00227,West,Jeans,Fashion,1,2535.21,2535.21,Completed,Riya Desai
+ORD2025000711,2025-02-17,CUST00074,West,Cooking Oil,Grocery,3,878.16,2634.48,Completed,Arjun Mehta
+ORD2025000712,2025-12-13,CUST00233,West,Sneakers,Fashion,1,2757.72,2757.72,Completed,Sara Khan
+ORD2025000713,2025-07-09,CUST00157,North,Snack Box,Grocery,6,237.32,1423.92,Completed,Myra Singh
+ORD2025000714,2025-06-19,CUST00149,North,Dry Fruits,Grocery,4,522.02,2088.08,Completed,Ira Malhotra
+ORD2025000715,2025-09-08,CUST00082,South,Perfume,Beauty,1,4802.82,4802.82,Completed,Tara Iyer
+ORD2025000716,2025-08-19,CUST00105,West,Snack Box,Grocery,3,224.52,673.56,Completed,Mira Joshi
+ORD2025000717,2025-08-12,CUST00163,North,Jacket,Fashion,1,5273.84,5273.84,Completed,Ira Malhotra
+ORD2025000718,2025-01-09,CUST00091,North,Jeans,Fashion,2,3475.35,6950.7,Completed,Ira Malhotra
+ORD2025000719,2025-07-21,CUST00072,East,Water Purifier,Home & Kitchen,2,5724.61,11449.22,Returned,Ishaan Das
+ORD2025000720,2025-04-12,CUST00205,North,Sneakers,Fashion,3,4705.86,14117.58,Completed,Reyansh Gupta
+ORD2025000721,2025-10-22,CUST00104,South,Smartphone,Electronics,1,37688.19,37688.19,Completed,Advik Reddy
+ORD2025000722,2025-07-04,CUST00162,West,Perfume,Beauty,1,4537.24,4537.24,Completed,Arjun Mehta
+ORD2025000723,2025-02-15,CUST00008,East,Perfume,Beauty,2,2276.41,4552.82,Completed,Kabir Mehta
+ORD2025000724,2025-11-20,CUST00020,West,Smartwatch,Electronics,2,8270.63,16541.26,Completed,Riya Desai
+ORD2025000725,2025-04-14,CUST00213,West,Rice Bag,Grocery,2,510.3,1020.6,Completed,Vivaan Shah
+ORD2025000726,2025-04-10,CUST00036,North,Smartwatch,Electronics,1,13723.45,13723.45,Cancelled,Dev Kapoor
+ORD2025000727,2025-12-08,CUST00199,South,Snack Box,Grocery,1,531.59,531.59,Completed,Tara Iyer
+ORD2025000728,2025-10-10,CUST00226,North,Headphones,Electronics,4,2244.3,8977.2,Completed,Dev Kapoor
+ORD2025000729,2025-11-10,CUST00121,East,Sneakers,Fashion,1,3678.78,3678.78,Completed,Ishaan Das
+ORD2025000730,2025-08-30,CUST00222,West,Coffee Pack,Grocery,1,867.54,867.54,Completed,Arjun Mehta
+ORD2025000731,2025-11-29,CUST00107,North,Dry Fruits,Grocery,5,255.28,1276.4,Returned,Ira Malhotra
+ORD2025000732,2025-02-12,CUST00238,West,Handbag,Fashion,1,2432.8,2432.8,Completed,Vivaan Shah
+ORD2025000733,2025-08-07,CUST00060,North,Perfume,Beauty,3,3275.21,9825.63,Completed,Reyansh Gupta
+ORD2025000734,2025-04-18,CUST00107,North,Snack Box,Grocery,1,283.75,283.75,Completed,Myra Singh
+ORD2025000735,2025-05-26,CUST00098,West,Vacuum Cleaner,Home & Kitchen,4,8168.86,32675.44,Completed,Mira Joshi
+ORD2025000736,2025-03-28,CUST00197,North,Dry Fruits,Grocery,3,1147.07,3441.21,Completed,Dev Kapoor
+ORD2025000737,2025-03-16,CUST00011,West,Rice Bag,Grocery,4,531.36,2125.44,Completed,Riya Desai
+ORD2025000738,2025-06-11,CUST00208,East,Mixer Grinder,Home & Kitchen,1,5348.49,5348.49,Completed,Aarav Shah
+ORD2025000739,2025-12-02,CUST00006,West,Coffee Pack,Grocery,2,724.16,1448.32,Completed,Vivaan Shah
+ORD2025000740,2025-08-20,CUST00079,West,Shampoo,Beauty,3,597.49,1792.47,Completed,Riya Desai
+ORD2025000741,2025-05-08,CUST00150,East,Sunscreen,Beauty,1,284.28,284.28,Completed,Anaya Roy
+ORD2025000742,2025-06-08,CUST00037,South,Dry Fruits,Grocery,1,1896.6,1896.6,Completed,Tara Iyer
+ORD2025000743,2025-07-13,CUST00123,North,Rice Bag,Grocery,1,521.22,521.22,Completed,Ira Malhotra
+ORD2025000744,2025-03-31,CUST00250,East,Mixer Grinder,Home & Kitchen,5,6924.24,34621.2,Completed,Diya Patel
+ORD2025000745,2025-07-10,CUST00206,South,Cooking Oil,Grocery,2,401.24,802.48,Completed,Advik Reddy
+ORD2025000746,2025-09-11,CUST00008,South,Vacuum Cleaner,Home & Kitchen,2,17872.47,35744.94,Completed,Vihaan Rao
+ORD2025000747,2025-03-30,CUST00148,East,Handbag,Fashion,3,1896.38,5689.14,Completed,Kabir Mehta
+ORD2025000748,2025-08-02,CUST00150,East,Air Fryer,Home & Kitchen,2,5459.95,10919.9,Completed,Aarav Shah
+ORD2025000749,2025-09-16,CUST00018,West,Vacuum Cleaner,Home & Kitchen,1,12443.49,12443.49,Completed,Riya Desai
+ORD2025000750,2025-07-09,CUST00163,North,Smartwatch,Electronics,1,2043.44,2043.44,Completed,Aditi Verma
+ORD2025000751,2025-04-17,CUST00131,North,Moisturizer,Beauty,2,476.68,953.36,Completed,Aditi Verma
+ORD2025000752,2025-07-22,CUST00171,West,Tablet,Electronics,1,38408.51,38408.51,Completed,Mira Joshi
+ORD2025000753,2025-10-17,CUST00075,North,Smartwatch,Electronics,4,15316.83,61267.32,Completed,Ira Malhotra
+ORD2025000754,2025-03-22,CUST00064,East,Shampoo,Beauty,3,187.05,561.15,Completed,Anaya Roy
+ORD2025000755,2025-07-29,CUST00184,North,Jacket,Fashion,1,8115.58,8115.58,Completed,Ira Malhotra
+ORD2025000756,2025-09-06,CUST00181,South,Jeans,Fashion,2,2953.09,5906.18,Completed,Vihaan Rao
+ORD2025000757,2025-04-28,CUST00041,North,Cooking Oil,Grocery,1,798.35,798.35,Completed,Aditi Verma
+ORD2025000758,2025-05-22,CUST00055,West,Cookware Set,Home & Kitchen,6,5509.63,33057.78,Completed,Arjun Mehta
+ORD2025000759,2025-11-21,CUST00147,West,Headphones,Electronics,4,8317.93,33271.72,Cancelled,Sara Khan
+ORD2025000760,2025-05-13,CUST00208,South,Rice Bag,Grocery,4,1063.89,4255.56,Completed,Saanvi Nair
+ORD2025000761,2025-08-07,CUST00051,East,Laptop,Electronics,1,81528.55,81528.55,Cancelled,Diya Patel
+ORD2025000762,2025-02-24,CUST00055,West,Sneakers,Fashion,1,6990.39,6990.39,Completed,Vivaan Shah
+ORD2025000763,2025-12-04,CUST00202,East,Face Serum,Beauty,1,446.02,446.02,Completed,Diya Patel
+ORD2025000764,2025-08-06,CUST00175,South,Perfume,Beauty,1,2078.82,2078.82,Completed,Saanvi Nair
+ORD2025000765,2025-10-05,CUST00226,West,Water Purifier,Home & Kitchen,1,6840.42,6840.42,Completed,Mira Joshi
+ORD2025000766,2025-08-08,CUST00196,South,Snack Box,Grocery,1,619.64,619.64,Completed,Tara Iyer
+ORD2025000767,2025-05-10,CUST00239,North,Rice Bag,Grocery,8,940.16,7521.28,Completed,Dev Kapoor
+ORD2025000768,2025-05-05,CUST00048,North,Sneakers,Fashion,1,5454.67,5454.67,Completed,Myra Singh
+ORD2025000769,2025-09-13,CUST00068,North,Smartphone,Electronics,1,56102.72,56102.72,Completed,Reyansh Gupta
+ORD2025000770,2025-11-10,CUST00060,East,Mixer Grinder,Home & Kitchen,3,8439.7,25319.1,Completed,Kabir Mehta
+ORD2025000771,2025-02-16,CUST00014,North,Cooking Oil,Grocery,2,246.19,492.38,Returned,Reyansh Gupta
+ORD2025000772,2025-11-05,CUST00195,North,Shampoo,Beauty,3,783.6,2350.8,Completed,Aditi Verma
+ORD2025000773,2025-10-30,CUST00166,South,Laptop,Electronics,2,100768.68,201537.36,Completed,Saanvi Nair
+ORD2025000774,2025-02-09,CUST00022,North,Cooking Oil,Grocery,4,158.12,632.48,Cancelled,Reyansh Gupta
+ORD2025000775,2025-02-09,CUST00050,South,Perfume,Beauty,2,4270.45,8540.9,Completed,Advik Reddy
+ORD2025000776,2025-09-11,CUST00048,South,Face Serum,Beauty,2,941.71,1883.42,Completed,Vihaan Rao
+ORD2025000777,2025-11-04,CUST00101,North,Jeans,Fashion,2,2550.86,5101.72,Completed,Dev Kapoor
+ORD2025000778,2025-05-24,CUST00114,West,Smartphone,Electronics,1,37786.7,37786.7,Completed,Sara Khan
+ORD2025000779,2025-08-22,CUST00073,East,Air Fryer,Home & Kitchen,1,6227.29,6227.29,Completed,Ishaan Das
+ORD2025000780,2025-12-31,CUST00233,West,Perfume,Beauty,1,1176.11,1176.11,Completed,Riya Desai
+ORD2025000781,2025-04-28,CUST00054,South,Face Serum,Beauty,1,478.05,478.05,Completed,Vihaan Rao
+ORD2025000782,2025-03-24,CUST00141,East,Cooking Oil,Grocery,3,200.59,601.77,Completed,Ishaan Das
+ORD2025000783,2025-12-28,CUST00110,West,Smartphone,Electronics,1,44716.24,44716.24,Completed,Sara Khan
+ORD2025000784,2025-04-13,CUST00097,North,Tablet,Electronics,1,22759.26,22759.26,Completed,Ira Malhotra
+ORD2025000785,2025-06-22,CUST00207,East,Jacket,Fashion,1,3124.75,3124.75,Cancelled,Diya Patel
+ORD2025000786,2025-06-11,CUST00245,South,Jeans,Fashion,3,2667.78,8003.34,Completed,Advik Reddy
+ORD2025000787,2025-07-10,CUST00002,North,Smartphone,Electronics,1,47463.58,47463.58,Cancelled,Ira Malhotra
+ORD2025000788,2025-04-09,CUST00116,East,Coffee Pack,Grocery,2,595.16,1190.32,Completed,Ishaan Das
+ORD2025000789,2025-09-05,CUST00030,East,Sneakers,Fashion,3,7090.23,21270.69,Returned,Kabir Mehta
+ORD2025000790,2025-09-10,CUST00109,North,Smartwatch,Electronics,1,7859.33,7859.33,Completed,Aditi Verma
+ORD2025000791,2025-03-15,CUST00155,South,Headphones,Electronics,3,10145.25,30435.75,Completed,Tara Iyer
+ORD2025000792,2025-06-25,CUST00103,South,Handbag,Fashion,1,1135.81,1135.81,Completed,Tara Iyer
+ORD2025000793,2025-01-21,CUST00078,South,Cooking Oil,Grocery,1,697.07,697.07,Completed,Saanvi Nair
+ORD2025000794,2025-03-22,CUST00079,East,Shampoo,Beauty,2,940.41,1880.82,Completed,Aarav Shah
+ORD2025000795,2025-12-27,CUST00075,North,Sneakers,Fashion,4,6533.57,26134.28,Completed,Aditi Verma
+ORD2025000796,2025-07-04,CUST00082,East,Air Fryer,Home & Kitchen,1,9586.48,9586.48,Completed,Ishaan Das
+ORD2025000797,2025-08-16,CUST00094,East,Moisturizer,Beauty,2,1058.81,2117.62,Completed,Kabir Mehta
+ORD2025000798,2025-11-21,CUST00172,North,T-Shirt,Fashion,1,829.29,829.29,Completed,Ira Malhotra
+ORD2025000799,2025-09-18,CUST00025,West,Water Purifier,Home & Kitchen,2,18070.48,36140.96,Completed,Sara Khan
+ORD2025000800,2025-10-17,CUST00011,North,Sneakers,Fashion,2,6053.49,12106.98,Completed,Aditi Verma
+ORD2025000801,2025-09-17,CUST00130,South,Smartphone,Electronics,2,64900.79,129801.58,Completed,Saanvi Nair
+ORD2025000802,2025-07-02,CUST00171,East,Water Purifier,Home & Kitchen,2,14610.56,29221.12,Completed,Ishaan Das
+ORD2025000803,2025-08-19,CUST00065,North,Sneakers,Fashion,1,1586.22,1586.22,Returned,Ira Malhotra
+ORD2025000804,2025-04-16,CUST00051,South,Shampoo,Beauty,2,614.56,1229.12,Completed,Vihaan Rao
+ORD2025000805,2025-11-22,CUST00157,West,Coffee Pack,Grocery,2,271.65,543.3,Completed,Arjun Mehta
+ORD2025000806,2025-03-07,CUST00097,North,Coffee Pack,Grocery,2,368.47,736.94,Completed,Aditi Verma
+ORD2025000807,2025-11-19,CUST00185,West,T-Shirt,Fashion,1,792.5,792.5,Completed,Arjun Mehta
+ORD2025000808,2025-11-17,CUST00037,South,Headphones,Electronics,1,8960.64,8960.64,Completed,Tara Iyer
+ORD2025000809,2025-02-21,CUST00031,East,Mixer Grinder,Home & Kitchen,1,3031.51,3031.51,Cancelled,Ishaan Das
+ORD2025000810,2025-09-17,CUST00139,South,Moisturizer,Beauty,1,390.34,390.34,Completed,Advik Reddy
+ORD2025000811,2025-12-28,CUST00099,South,Laptop,Electronics,1,31687.07,31687.07,Completed,Saanvi Nair
+ORD2025000812,2025-07-28,CUST00183,South,Perfume,Beauty,1,4866.2,4866.2,Completed,Neel Menon
+ORD2025000813,2025-05-05,CUST00127,West,Dry Fruits,Grocery,3,1602.34,4807.02,Completed,Mira Joshi
+ORD2025000814,2025-11-17,CUST00089,North,Water Purifier,Home & Kitchen,1,6239.01,6239.01,Completed,Dev Kapoor
+ORD2025000815,2025-07-07,CUST00040,West,Snack Box,Grocery,3,115.56,346.68,Completed,Riya Desai
+ORD2025000816,2025-02-14,CUST00041,West,Face Serum,Beauty,2,1339.41,2678.82,Completed,Arjun Mehta
+ORD2025000817,2025-04-01,CUST00189,South,Laptop,Electronics,3,51167.82,153503.46,Cancelled,Advik Reddy
+ORD2025000818,2025-09-07,CUST00057,North,Laptop,Electronics,1,76931.56,76931.56,Completed,Reyansh Gupta
+ORD2025000819,2025-06-16,CUST00126,North,Coffee Pack,Grocery,2,514.65,1029.3,Cancelled,Dev Kapoor
+ORD2025000820,2025-03-21,CUST00205,East,Shampoo,Beauty,2,886.35,1772.7,Completed,Aarav Shah
+ORD2025000821,2025-10-19,CUST00225,South,Laptop,Electronics,5,51600.34,258001.7,Completed,Tara Iyer
+ORD2025000822,2025-02-14,CUST00067,North,Dry Fruits,Grocery,2,1574.33,3148.66,Completed,Myra Singh
+ORD2025000823,2025-03-21,CUST00028,South,Laptop,Electronics,2,32432.45,64864.9,Completed,Advik Reddy
+ORD2025000824,2025-06-19,CUST00194,East,Snack Box,Grocery,2,625.72,1251.44,Completed,Aarav Shah
+ORD2025000825,2025-01-15,CUST00172,North,Dry Fruits,Grocery,3,2162.48,6487.44,Completed,Ira Malhotra
+ORD2025000826,2025-05-22,CUST00083,North,Tablet,Electronics,1,39041.13,39041.13,Completed,Ira Malhotra
+ORD2025000827,2025-11-29,CUST00149,North,Coffee Pack,Grocery,2,538.21,1076.42,Completed,Ira Malhotra
+ORD2025000828,2025-12-10,CUST00048,East,Moisturizer,Beauty,2,468.99,937.98,Completed,Diya Patel
+ORD2025000829,2025-11-15,CUST00176,West,Perfume,Beauty,4,4562.58,18250.32,Completed,Arjun Mehta
+ORD2025000830,2025-04-29,CUST00182,West,Tablet,Electronics,2,38926.87,77853.74,Cancelled,Vivaan Shah
+ORD2025000831,2025-01-24,CUST00075,North,Air Fryer,Home & Kitchen,1,5830.52,5830.52,Completed,Ira Malhotra
+ORD2025000832,2025-10-25,CUST00118,East,Vacuum Cleaner,Home & Kitchen,6,11573.09,69438.54,Cancelled,Kabir Mehta
+ORD2025000833,2025-05-17,CUST00084,West,Sneakers,Fashion,1,4115.63,4115.63,Completed,Arjun Mehta
+ORD2025000834,2025-10-01,CUST00008,North,Smartphone,Electronics,1,55278.99,55278.99,Completed,Dev Kapoor
+ORD2025000835,2025-02-13,CUST00032,East,Sunscreen,Beauty,1,945.91,945.91,Completed,Ishaan Das
+ORD2025000836,2025-09-01,CUST00240,South,Coffee Pack,Grocery,1,675.24,675.24,Completed,Tara Iyer
+ORD2025000837,2025-08-03,CUST00115,North,Moisturizer,Beauty,1,1092.25,1092.25,Completed,Dev Kapoor
+ORD2025000838,2025-12-02,CUST00037,East,Laptop,Electronics,1,50178.55,50178.55,Completed,Ishaan Das
+ORD2025000839,2025-02-07,CUST00012,East,Laptop,Electronics,3,58480.32,175440.96,Completed,Diya Patel
+ORD2025000840,2025-05-29,CUST00089,South,Sunscreen,Beauty,3,231.14,693.42,Completed,Saanvi Nair
+ORD2025000841,2025-12-28,CUST00246,West,Water Purifier,Home & Kitchen,1,20058.41,20058.41,Completed,Mira Joshi
+ORD2025000842,2025-05-23,CUST00097,South,Coffee Pack,Grocery,2,513.41,1026.82,Completed,Advik Reddy
+ORD2025000843,2025-08-29,CUST00250,West,Moisturizer,Beauty,1,785.45,785.45,Completed,Arjun Mehta
+ORD2025000844,2025-02-28,CUST00123,West,Tablet,Electronics,5,18304.96,91524.8,Completed,Riya Desai
+ORD2025000845,2025-09-23,CUST00191,West,Smartwatch,Electronics,1,4955.55,4955.55,Completed,Riya Desai
+ORD2025000846,2025-04-11,CUST00197,North,Smartwatch,Electronics,2,11199.06,22398.12,Returned,Dev Kapoor
+ORD2025000847,2025-07-28,CUST00008,East,Headphones,Electronics,1,3327.85,3327.85,Completed,Ishaan Das
+ORD2025000848,2025-11-18,CUST00002,West,Headphones,Electronics,2,1425.56,2851.12,Completed,Vivaan Shah
+ORD2025000849,2025-08-30,CUST00231,West,Sunscreen,Beauty,1,1039.61,1039.61,Completed,Vivaan Shah
+ORD2025000850,2025-06-23,CUST00234,East,Coffee Pack,Grocery,3,469.88,1409.64,Completed,Kabir Mehta
+ORD2025000851,2025-03-11,CUST00034,West,Face Serum,Beauty,1,991.46,991.46,Completed,Mira Joshi
+ORD2025000852,2025-05-05,CUST00162,North,Shampoo,Beauty,4,477.99,1911.96,Completed,Aditi Verma
+ORD2025000853,2025-11-06,CUST00231,North,Sunscreen,Beauty,2,1092.85,2185.7,Completed,Ira Malhotra
+ORD2025000854,2025-03-20,CUST00238,East,Mixer Grinder,Home & Kitchen,3,3949.61,11848.83,Completed,Ishaan Das
+ORD2025000855,2025-08-28,CUST00075,South,Mixer Grinder,Home & Kitchen,3,6878.84,20636.52,Completed,Tara Iyer
+ORD2025000856,2025-06-27,CUST00205,South,Moisturizer,Beauty,10,1512.34,15123.4,Completed,Neel Menon
+ORD2025000857,2025-04-28,CUST00162,North,Air Fryer,Home & Kitchen,1,10439.12,10439.12,Returned,Dev Kapoor
+ORD2025000858,2025-09-19,CUST00232,South,Headphones,Electronics,1,5578.0,5578.0,Completed,Neel Menon
+ORD2025000859,2025-05-13,CUST00037,West,Rice Bag,Grocery,1,1409.07,1409.07,Completed,Vivaan Shah
+ORD2025000860,2025-04-15,CUST00151,South,Perfume,Beauty,1,2789.49,2789.49,Completed,Vihaan Rao
+ORD2025000861,2025-07-13,CUST00007,North,Perfume,Beauty,2,2572.14,5144.28,Completed,Aditi Verma
+ORD2025000862,2025-10-04,CUST00090,North,Shampoo,Beauty,8,555.99,4447.92,Completed,Myra Singh
+ORD2025000863,2025-11-12,CUST00003,East,Tablet,Electronics,8,21344.34,170754.72,Completed,Anaya Roy
+ORD2025000864,2025-08-18,CUST00111,North,Cooking Oil,Grocery,2,201.32,402.64,Returned,Reyansh Gupta
+ORD2025000865,2025-08-30,CUST00203,South,Moisturizer,Beauty,2,751.54,1503.08,Completed,Neel Menon
+ORD2025000866,2025-10-15,CUST00165,South,Rice Bag,Grocery,4,441.98,1767.92,Completed,Saanvi Nair
+ORD2025000867,2025-04-09,CUST00080,West,Face Serum,Beauty,5,1050.36,5251.8,Completed,Mira Joshi
+ORD2025000868,2025-04-02,CUST00107,East,Perfume,Beauty,1,3284.67,3284.67,Completed,Diya Patel
+ORD2025000869,2025-06-26,CUST00092,North,T-Shirt,Fashion,2,1696.0,3392.0,Completed,Aditi Verma
+ORD2025000870,2025-08-19,CUST00183,East,Smartwatch,Electronics,3,2097.67,6293.01,Completed,Diya Patel
+ORD2025000871,2025-08-24,CUST00067,East,T-Shirt,Fashion,1,1231.81,1231.81,Completed,Diya Patel
+ORD2025000872,2025-02-26,CUST00023,North,Air Fryer,Home & Kitchen,1,8306.22,8306.22,Completed,Ira Malhotra
+ORD2025000873,2025-10-12,CUST00127,South,Smartwatch,Electronics,7,1834.31,12840.17,Completed,Vihaan Rao
+ORD2025000874,2025-05-13,CUST00208,West,Tablet,Electronics,7,18481.02,129367.14,Completed,Vivaan Shah
+ORD2025000875,2025-11-17,CUST00120,West,Rice Bag,Grocery,4,433.65,1734.6,Completed,Mira Joshi
+ORD2025000876,2025-09-22,CUST00052,West,T-Shirt,Fashion,3,624.41,1873.23,Completed,Vivaan Shah
+ORD2025000877,2025-12-25,CUST00012,West,Jeans,Fashion,1,1540.61,1540.61,Completed,Arjun Mehta
+ORD2025000878,2025-08-19,CUST00236,East,Snack Box,Grocery,1,320.72,320.72,Completed,Anaya Roy
+ORD2025000879,2025-07-12,CUST00191,North,Jacket,Fashion,2,5467.8,10935.6,Cancelled,Myra Singh
+ORD2025000880,2025-03-10,CUST00039,North,Coffee Pack,Grocery,2,180.76,361.52,Completed,Myra Singh
+ORD2025000881,2025-05-26,CUST00019,West,Laptop,Electronics,2,41273.29,82546.58,Completed,Vivaan Shah
+ORD2025000882,2025-11-10,CUST00033,West,Shampoo,Beauty,2,197.66,395.32,Completed,Arjun Mehta
+ORD2025000883,2025-05-20,CUST00095,South,T-Shirt,Fashion,1,1124.06,1124.06,Completed,Tara Iyer
+ORD2025000884,2025-01-20,CUST00203,East,Tablet,Electronics,3,21821.14,65463.42,Completed,Kabir Mehta
+ORD2025000885,2025-03-31,CUST00040,East,Perfume,Beauty,1,3241.99,3241.99,Completed,Anaya Roy
+ORD2025000886,2025-08-06,CUST00205,East,Coffee Pack,Grocery,1,350.8,350.8,Cancelled,Aarav Shah
+ORD2025000887,2025-08-18,CUST00001,South,Smartwatch,Electronics,1,1899.78,1899.78,Completed,Saanvi Nair
+ORD2025000888,2025-12-26,CUST00185,West,Headphones,Electronics,1,11337.45,11337.45,Completed,Sara Khan
+ORD2025000889,2025-12-07,CUST00071,East,Smartphone,Electronics,3,15065.25,45195.75,Completed,Ishaan Das
+ORD2025000890,2025-07-13,CUST00241,South,Water Purifier,Home & Kitchen,1,7846.89,7846.89,Completed,Vihaan Rao
+ORD2025000891,2025-07-22,CUST00119,East,Smartphone,Electronics,1,17206.62,17206.62,Completed,Kabir Mehta
+ORD2025000892,2025-10-20,CUST00068,West,Cooking Oil,Grocery,3,885.4,2656.2,Completed,Vivaan Shah
+ORD2025000893,2025-01-18,CUST00061,East,Handbag,Fashion,2,4282.43,8564.86,Completed,Aarav Shah
+ORD2025000894,2025-08-06,CUST00207,North,Perfume,Beauty,1,3551.45,3551.45,Completed,Aditi Verma
+ORD2025000895,2025-06-23,CUST00101,North,Coffee Pack,Grocery,1,939.76,939.76,Completed,Ira Malhotra
+ORD2025000896,2025-10-13,CUST00089,South,Snack Box,Grocery,1,148.64,148.64,Completed,Tara Iyer
+ORD2025000897,2025-10-20,CUST00184,West,Sneakers,Fashion,2,7339.36,14678.72,Completed,Mira Joshi
+ORD2025000898,2025-08-28,CUST00135,West,Tablet,Electronics,1,16568.55,16568.55,Completed,Vivaan Shah
+ORD2025000899,2025-08-28,CUST00166,South,Smartwatch,Electronics,1,11780.68,11780.68,Completed,Tara Iyer
+ORD2025000900,2025-09-10,CUST00112,South,Cooking Oil,Grocery,1,447.67,447.67,Completed,Tara Iyer
+ORD2025000901,2025-07-31,CUST00017,East,Headphones,Electronics,2,5038.66,10077.32,Completed,Ishaan Das
+ORD2025000902,2025-03-25,CUST00002,North,Headphones,Electronics,1,11223.05,11223.05,Completed,Reyansh Gupta
+ORD2025000903,2025-04-14,CUST00010,South,Cookware Set,Home & Kitchen,3,1884.9,5654.7,Completed,Saanvi Nair
+ORD2025000904,2025-09-28,CUST00144,North,Shampoo,Beauty,1,947.57,947.57,Completed,Ira Malhotra
+ORD2025000905,2025-08-14,CUST00129,North,Jeans,Fashion,2,1823.02,3646.04,Completed,Ira Malhotra
+ORD2025000906,2025-03-28,CUST00187,East,Cooking Oil,Grocery,1,626.04,626.04,Completed,Kabir Mehta
+ORD2025000907,2025-11-17,CUST00224,East,Jeans,Fashion,1,3413.32,3413.32,Cancelled,Ishaan Das
+ORD2025000908,2025-12-24,CUST00044,East,Smartphone,Electronics,1,12225.66,12225.66,Completed,Aarav Shah
+ORD2025000909,2025-08-17,CUST00240,East,Mixer Grinder,Home & Kitchen,3,7983.19,23949.57,Completed,Kabir Mehta
+ORD2025000910,2025-03-25,CUST00233,South,Tablet,Electronics,4,31848.08,127392.32,Completed,Advik Reddy
+ORD2025000911,2025-12-09,CUST00154,North,Coffee Pack,Grocery,1,722.39,722.39,Completed,Reyansh Gupta
+ORD2025000912,2025-03-28,CUST00133,South,Tablet,Electronics,1,14265.74,14265.74,Completed,Tara Iyer
+ORD2025000913,2025-06-07,CUST00045,West,Mixer Grinder,Home & Kitchen,4,5373.7,21494.8,Completed,Sara Khan
+ORD2025000914,2025-11-10,CUST00045,South,Perfume,Beauty,2,3867.57,7735.14,Completed,Advik Reddy
+ORD2025000915,2025-07-10,CUST00005,East,Jeans,Fashion,1,2031.32,2031.32,Completed,Aarav Shah
+ORD2025000916,2025-03-30,CUST00162,South,Sneakers,Fashion,1,2176.41,2176.41,Completed,Vihaan Rao
+ORD2025000917,2025-01-30,CUST00109,East,Jeans,Fashion,2,1458.37,2916.74,Completed,Kabir Mehta
+ORD2025000918,2025-05-12,CUST00048,East,Rice Bag,Grocery,2,1574.31,3148.62,Completed,Anaya Roy
+ORD2025000919,2025-09-03,CUST00034,East,Water Purifier,Home & Kitchen,2,6137.71,12275.42,Completed,Diya Patel
+ORD2025000920,2025-09-18,CUST00016,South,Rice Bag,Grocery,5,1348.74,6743.7,Completed,Saanvi Nair
+ORD2025000921,2025-03-23,CUST00161,West,Shampoo,Beauty,2,949.49,1898.98,Completed,Sara Khan
+ORD2025000922,2025-02-27,CUST00172,West,Sneakers,Fashion,1,1247.14,1247.14,Completed,Riya Desai
+ORD2025000923,2025-09-14,CUST00158,West,Handbag,Fashion,1,1634.06,1634.06,Completed,Riya Desai
+ORD2025000924,2025-02-28,CUST00028,South,Headphones,Electronics,1,8317.83,8317.83,Completed,Vihaan Rao
+ORD2025000925,2025-01-24,CUST00011,West,Air Fryer,Home & Kitchen,1,4129.9,4129.9,Completed,Sara Khan
+ORD2025000926,2025-06-27,CUST00027,East,Face Serum,Beauty,1,1400.09,1400.09,Completed,Kabir Mehta
+ORD2025000927,2025-07-28,CUST00188,West,Jeans,Fashion,1,2646.48,2646.48,Completed,Riya Desai
+ORD2025000928,2025-03-30,CUST00185,West,Mixer Grinder,Home & Kitchen,2,5740.58,11481.16,Completed,Vivaan Shah
+ORD2025000929,2025-03-19,CUST00074,North,T-Shirt,Fashion,1,847.14,847.14,Completed,Myra Singh
+ORD2025000930,2025-03-28,CUST00014,South,Handbag,Fashion,1,4744.24,4744.24,Completed,Tara Iyer
+ORD2025000931,2025-05-06,CUST00080,East,T-Shirt,Fashion,2,1191.04,2382.08,Completed,Diya Patel
+ORD2025000932,2025-01-04,CUST00203,South,Rice Bag,Grocery,2,571.84,1143.68,Completed,Saanvi Nair
+ORD2025000933,2025-01-05,CUST00036,East,Vacuum Cleaner,Home & Kitchen,3,13699.58,41098.74,Completed,Aarav Shah
+ORD2025000934,2025-05-16,CUST00200,North,Snack Box,Grocery,3,585.05,1755.15,Completed,Dev Kapoor
+ORD2025000935,2025-01-08,CUST00116,West,T-Shirt,Fashion,2,1299.92,2599.84,Completed,Riya Desai
+ORD2025000936,2025-04-27,CUST00036,West,Face Serum,Beauty,1,1169.99,1169.99,Completed,Vivaan Shah
+ORD2025000937,2025-08-01,CUST00234,West,Laptop,Electronics,1,54369.9,54369.9,Completed,Vivaan Shah
+ORD2025000938,2025-01-12,CUST00130,West,Headphones,Electronics,2,1670.51,3341.02,Completed,Arjun Mehta
+ORD2025000939,2025-08-14,CUST00168,South,Handbag,Fashion,1,2118.84,2118.84,Completed,Tara Iyer
+ORD2025000940,2025-08-15,CUST00025,South,Jeans,Fashion,1,829.22,829.22,Completed,Tara Iyer
+ORD2025000941,2025-07-29,CUST00093,South,Coffee Pack,Grocery,1,939.7,939.7,Completed,Saanvi Nair
+ORD2025000942,2025-08-17,CUST00159,West,Jeans,Fashion,1,1399.92,1399.92,Completed,Vivaan Shah
+ORD2025000943,2025-10-23,CUST00162,North,Moisturizer,Beauty,1,1331.57,1331.57,Cancelled,Reyansh Gupta
+ORD2025000944,2025-01-26,CUST00016,West,T-Shirt,Fashion,1,552.14,552.14,Cancelled,Riya Desai
+ORD2025000945,2025-03-03,CUST00152,South,Laptop,Electronics,3,51255.29,153765.87,Completed,Tara Iyer
+ORD2025000946,2025-04-26,CUST00237,North,Smartphone,Electronics,4,32423.53,129694.12,Completed,Ira Malhotra
+ORD2025000947,2025-09-09,CUST00197,West,Face Serum,Beauty,1,882.59,882.59,Completed,Mira Joshi
+ORD2025000948,2025-11-15,CUST00052,West,Tablet,Electronics,5,41530.73,207653.65,Completed,Sara Khan
+ORD2025000949,2025-12-02,CUST00229,West,Face Serum,Beauty,1,2117.5,2117.5,Completed,Riya Desai
+ORD2025000950,2025-08-01,CUST00171,North,Air Fryer,Home & Kitchen,4,12690.59,50762.36,Completed,Myra Singh
+ORD2025000951,2025-05-30,CUST00015,North,Tablet,Electronics,5,14450.27,72251.35,Completed,Dev Kapoor
+ORD2025000952,2025-05-31,CUST00033,West,Cookware Set,Home & Kitchen,1,6026.15,6026.15,Returned,Vivaan Shah
+ORD2025000953,2025-01-22,CUST00231,South,Coffee Pack,Grocery,3,293.92,881.76,Completed,Tara Iyer
+ORD2025000954,2025-06-19,CUST00053,South,Sneakers,Fashion,6,6954.3,41725.8,Completed,Tara Iyer
+ORD2025000955,2025-07-07,CUST00025,West,Snack Box,Grocery,4,384.83,1539.32,Completed,Vivaan Shah
+ORD2025000956,2025-03-18,CUST00113,South,Rice Bag,Grocery,6,771.39,4628.34,Completed,Saanvi Nair
+ORD2025000957,2025-10-08,CUST00132,East,Sneakers,Fashion,2,2189.26,4378.52,Completed,Ishaan Das
+ORD2025000958,2025-10-24,CUST00144,South,Rice Bag,Grocery,1,268.3,268.3,Completed,Vihaan Rao
+ORD2025000959,2025-04-21,CUST00165,West,Perfume,Beauty,3,1739.73,5219.19,Completed,Riya Desai
+ORD2025000960,2025-11-30,CUST00250,North,T-Shirt,Fashion,2,1670.94,3341.88,Completed,Dev Kapoor
+ORD2025000961,2025-02-09,CUST00190,West,Tablet,Electronics,2,41485.01,82970.02,Completed,Sara Khan
+ORD2025000962,2025-11-29,CUST00007,West,Handbag,Fashion,1,6324.8,6324.8,Completed,Mira Joshi
+ORD2025000963,2025-10-08,CUST00023,West,Face Serum,Beauty,2,446.48,892.96,Completed,Riya Desai
+ORD2025000964,2025-03-23,CUST00001,North,Vacuum Cleaner,Home & Kitchen,1,14251.4,14251.4,Returned,Ira Malhotra
+ORD2025000965,2025-08-26,CUST00099,East,Moisturizer,Beauty,3,522.87,1568.61,Completed,Diya Patel
+ORD2025000966,2025-04-24,CUST00088,South,Jacket,Fashion,1,5572.06,5572.06,Completed,Neel Menon
+ORD2025000967,2025-10-19,CUST00234,South,Cooking Oil,Grocery,3,369.95,1109.85,Completed,Tara Iyer
+ORD2025000968,2025-02-28,CUST00092,North,Water Purifier,Home & Kitchen,3,10744.11,32232.33,Completed,Reyansh Gupta
+ORD2025000969,2025-03-31,CUST00008,North,Moisturizer,Beauty,1,982.08,982.08,Returned,Dev Kapoor
+ORD2025000970,2025-04-23,CUST00221,North,Smartphone,Electronics,2,19265.82,38531.64,Completed,Dev Kapoor
+ORD2025000971,2025-03-14,CUST00066,East,Vacuum Cleaner,Home & Kitchen,1,11913.54,11913.54,Cancelled,Anaya Roy
+ORD2025000972,2025-05-02,CUST00229,North,Handbag,Fashion,6,4474.71,26848.26,Completed,Reyansh Gupta
+ORD2025000973,2025-08-08,CUST00194,East,Jacket,Fashion,3,2461.37,7384.11,Completed,Kabir Mehta
+ORD2025000974,2025-08-20,CUST00221,North,Jeans,Fashion,1,3312.54,3312.54,Completed,Aditi Verma
+ORD2025000975,2025-07-22,CUST00205,West,Headphones,Electronics,1,6414.69,6414.69,Completed,Mira Joshi
+ORD2025000976,2025-03-11,CUST00036,North,Mixer Grinder,Home & Kitchen,1,7290.84,7290.84,Completed,Reyansh Gupta
+ORD2025000977,2025-03-15,CUST00157,South,Tablet,Electronics,1,35464.03,35464.03,Completed,Advik Reddy
+ORD2025000978,2025-12-02,CUST00104,East,Jeans,Fashion,5,2716.71,13583.55,Completed,Ishaan Das
+ORD2025000979,2025-04-02,CUST00158,North,Mixer Grinder,Home & Kitchen,3,6598.08,19794.24,Completed,Myra Singh
+ORD2025000980,2025-02-07,CUST00187,West,Jacket,Fashion,1,8063.25,8063.25,Returned,Mira Joshi
+ORD2025000981,2025-06-15,CUST00126,West,Jacket,Fashion,4,6102.04,24408.16,Completed,Arjun Mehta
+ORD2025000982,2025-01-03,CUST00079,North,Dry Fruits,Grocery,1,792.52,792.52,Completed,Aditi Verma
+ORD2025000983,2025-05-06,CUST00230,South,T-Shirt,Fashion,3,448.36,1345.08,Completed,Advik Reddy
+ORD2025000984,2025-11-09,CUST00166,East,Dry Fruits,Grocery,1,1432.19,1432.19,Completed,Anaya Roy
+ORD2025000985,2025-04-08,CUST00222,South,Jacket,Fashion,2,1997.65,3995.3,Completed,Tara Iyer
+ORD2025000986,2025-09-14,CUST00060,South,Dry Fruits,Grocery,4,720.52,2882.08,Completed,Neel Menon
+ORD2025000987,2025-06-28,CUST00210,North,Snack Box,Grocery,1,133.39,133.39,Completed,Ira Malhotra
+ORD2025000988,2025-05-10,CUST00081,North,Air Fryer,Home & Kitchen,2,9263.32,18526.64,Completed,Myra Singh
+ORD2025000989,2025-08-30,CUST00116,West,Air Fryer,Home & Kitchen,7,5183.55,36284.85,Completed,Sara Khan
+ORD2025000990,2025-08-06,CUST00216,East,Snack Box,Grocery,1,435.72,435.72,Completed,Kabir Mehta
+ORD2025000991,2025-04-27,CUST00089,North,Water Purifier,Home & Kitchen,1,20131.0,20131.0,Completed,Aditi Verma
+ORD2025000992,2025-03-23,CUST00063,South,Sneakers,Fashion,2,6377.85,12755.7,Completed,Saanvi Nair
+ORD2025000993,2025-12-01,CUST00229,East,Laptop,Electronics,1,53382.57,53382.57,Returned,Anaya Roy
+ORD2025000994,2025-03-03,CUST00242,North,Jacket,Fashion,1,5617.16,5617.16,Completed,Ira Malhotra
+ORD2025000995,2025-12-17,CUST00078,North,Jacket,Fashion,1,5722.58,5722.58,Completed,Myra Singh
+ORD2025000996,2025-06-21,CUST00077,South,Coffee Pack,Grocery,3,544.12,1632.36,Completed,Neel Menon
+ORD2025000997,2025-12-30,CUST00057,West,Sneakers,Fashion,1,5327.22,5327.22,Completed,Riya Desai
+ORD2025000998,2025-05-09,CUST00006,West,Vacuum Cleaner,Home & Kitchen,1,6991.66,6991.66,Completed,Sara Khan
+ORD2025000999,2025-07-26,CUST00139,West,Shampoo,Beauty,3,932.77,2798.31,Completed,Vivaan Shah
+ORD2025001000,2025-08-13,CUST00064,South,Jeans,Fashion,2,1063.91,2127.82,Completed,Neel Menon
