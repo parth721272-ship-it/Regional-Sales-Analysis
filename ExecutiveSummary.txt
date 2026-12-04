@@ -1,0 +1,83 @@
+EXECUTIVE SUMMARY
+Project: Unlocking Revenue – Regional Sales Analysis
+Tools: MySQL 8.0 and Power BI
+
+1. PROJECT OVERVIEW
+
+This project analyzes 1,000 sales records from 2025 across four regions: East, West, North, and South.
+
+The main objective is to understand sales performance, identify revenue losses caused by cancellations and returns, and find opportunities to improve business performance.
+
+2. KEY BUSINESS INSIGHTS
+
+Insight 1: Regional Sales Performance
+- Sales performance should be compared across all four regions.
+- Identify regions generating the highest completed revenue.
+- Regions with lower revenue need further investigation.
+
+Suggested Action:
+Study successful sales strategies from high-performing regions and apply them to weaker regions.
+
+Insight 2: Order Cancellations and Returns
+- Cancelled and returned orders represent potential revenue loss.
+- Compare cancellation and return percentages across regions.
+- Identify regions with unusually high cancellation or return rates.
+
+Suggested Action:
+Investigate customer complaints, delivery problems, product quality, and order processing issues.
+
+Insight 3: Product Performance
+- Product-level analysis helps identify products associated with high cancellation and return values.
+- Products with frequent returns may indicate customer dissatisfaction.
+
+Suggested Action:
+Review product quality, descriptions, packaging, and customer feedback.
+
+Insight 4: Category Performance
+- Compare completed revenue across product categories.
+- Identify categories contributing the most to total sales.
+- Monitor categories with lower sales contributions.
+
+Suggested Action:
+Focus marketing activities on strong categories and investigate why weaker categories are underperforming.
+
+Insight 5: Sales Agent Performance
+- Compare sales agents based on completed revenue.
+- Identify high-performing agents and opportunities to improve team performance.
+
+Suggested Action:
+Recognize successful sales agents and share their selling techniques with the wider team.
+
+Insight 6: Monthly Sales Trends
+- Monthly analysis helps identify changes in revenue throughout 2025.
+- Identify strong and weak sales months.
+
+Suggested Action:
+Plan promotions and sales campaigns during weaker months and prepare inventory for stronger months.
+
+Insight 7: Customer Returns
+- Identify customers with three or more returned orders.
+- Repeated returns may indicate product, service, or customer-experience problems.
+
+Suggested Action:
+Investigate repeated returns and contact customers to understand the reasons.
+
+3. BUSINESS RECOMMENDATIONS
+
+1. Monitor regional sales performance every month.
+2. Reduce cancellations and returns by identifying their root causes.
+3. Improve product quality and customer satisfaction.
+4. Support low-performing sales agents with training.
+5. Focus marketing on profitable product categories.
+6. Monitor repeated customer returns.
+7. Use the Power BI dashboard for regular business reviews.
+
+4. CONCLUSION
+
+This project demonstrates how MySQL and Power BI can turn raw sales data into useful business information.
+
+SQL was used to analyze sales performance, revenue, cancellations, returns, products, categories, and sales agents.
+
+Power BI was used to create an interactive dashboard with KPI cards, charts, a matrix, and slicers.
+
+The analysis provides a foundation for better business decisions, improved sales performance, and reduced revenue losses.
