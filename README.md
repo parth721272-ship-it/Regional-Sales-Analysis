@@ -54,7 +54,7 @@ The project includes SQL queries designed to investigate seven business question
 6. Category-wise sales contribution.
 7. Customers with three or more returned orders.
 
-*Note: The queries in the current SQL file are commented out. Uncomment the relevant query before executing it in MySQL.*
+**Execution note:** The SQL statements in `Sql File.sql` are currently commented out. Before running a query, remove the leading `--` comment markers from that query's lines. Execute one analysis query at a time after importing the CSV into MySQL as a table named `Sales`. Also select or create the `RegionalSalesDB` database before running the analysis.
 
 ## 📈 Power BI Dashboard
 
@@ -113,11 +113,11 @@ Regional-Sales-Analysis/
 
 ### 1. SQL Analysis
 
-1. Download `RegionalSales2025_Small.csv`.
-2. Import the dataset into MySQL.
-3. Create or select the `RegionalSalesDB` database.
+1. Download or clone this repository.
+2. Create or select the `RegionalSalesDB` database in MySQL.
+3. Import `RegionalSales2025_Small.csv` into a table named `Sales`.
 4. Open `Sql File.sql`.
-5. Uncomment and execute the required SQL queries.
+5. Uncomment and execute one query at a time.
 
 ### 2. Power BI Dashboard
 
