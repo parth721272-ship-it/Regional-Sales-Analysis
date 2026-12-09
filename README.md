@@ -1,64 +1,152 @@
-# Unlocking Revenue: Regional Sales Analysis
+# 📊 Unlocking Revenue: Regional Sales Analysis
 
-## Project Overview
-This project analyzes regional sales data to identify revenue trends, sales performance, cancellations, and product returns using **MySQL and Power BI**.
+### Business Intelligence Project | MySQL 8.0 · Power BI
 
-## Business Problem
-The business wants to understand:
-- Which regions generate the highest revenue?
-- Which products have the most returns?
-- How many orders are cancelled or returned?
-- Which sales agents perform best?
-- How does revenue change month by month?
+## 📌 Project Overview
 
-## Tools & Technologies
-- **MySQL 8.0** – Data storage and SQL analysis
-- **Power BI Desktop** – Interactive dashboard and visualization
-- **DAX** – Measures and calculations
-- **CSV** – Dataset
+This project analyzes a 2025 sales dataset containing **1,000 sales records across four regions: East, West, North, and South**.
 
-## Dataset
+Using MySQL and Microsoft Power BI, the project explores sales performance, completed revenue, order cancellations, product returns, category performance, and sales agent performance.
+
+The goal is to transform raw sales data into useful business information that supports better decision-making.
+
+## 🎯 Business Objectives
+
+- Compare sales performance across four regions.
+- Analyze monthly completed revenue.
+- Measure order cancellations and product returns.
+- Identify products and categories associated with revenue loss.
+- Evaluate sales agent performance.
+- Identify customers with repeated product returns.
+- Present key business metrics through an interactive dashboard.
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| MySQL 8.0 | SQL-based data analysis |
+| Power BI Desktop | Interactive dashboard development |
+| DAX | Measures and calculations |
+| CSV | Source dataset |
+
+## 📂 Dataset Overview
+
+**Dataset:** `RegionalSales2025_Small.csv`
+
 - 1,000 sales records
 - 11 columns
-- Sales data from 2025
+- Sales period: 2025
 - Four regions: East, West, North, South
 
-## SQL Analysis
-The project includes 7 SQL analyses:
-1. Monthly revenue by region
-2. Cancellation and return percentages by region
-3. Top 3 region and product combinations by lost revenue
-4. Average order value by category
-5. Top 5 sales agents by completed revenue
-6. Category contribution to total sales
-7. Customers with 3 or more returned orders
+**Key fields include:**
 
-## Power BI Dashboard
-The interactive dashboard includes:
+`OrderID`, `Date`, `CustomerID`, `Region`, `ProductName`, `Category`, `Quantity`, `UnitPrice`, `TotalAmount`, `OrderStatus`, and `SalesAgent`.
+
+## 🔍 SQL Analysis
+
+The project includes SQL queries designed to investigate seven business questions:
+
+1. Monthly completed revenue by region.
+2. Cancellation and return percentages by region.
+3. Top region-product combinations by lost revenue.
+4. Average order value by category.
+5. Top five sales agents by completed revenue.
+6. Category-wise sales contribution.
+7. Customers with three or more returned orders.
+
+*Note: The queries in the current SQL file are commented out. Uncomment the relevant query before executing it in MySQL.*
+
+## 📈 Power BI Dashboard
+
+The interactive dashboard presents business performance through KPI cards, charts, a matrix, and slicers.
+
+### Key Dashboard Metrics
+
 - Total Completed Sales
 - Total Cancellations
 - Average Order Value
 - Total Orders
 - Most Returned Product
-- Sales by Region
-- Monthly Sales Trends
-- Order Status by Region
-- Regional Sales by Category
-- Region, Category and Sales Agent slicers
 
-## Key Business Goals
-- Improve regional sales performance
-- Reduce cancellations and product returns
-- Identify high-performing products and sales agents
-- Support data-driven business decisions
+### Dashboard Analysis
 
-## Project Files
-- `Regional_Sales_Dashboard.pbix` – Power BI dashboard
-- `RegionalSales2025_Small.csv` – Dataset
-- `Sales_Analysis.sql` – SQL queries
+- Sales performance by region
+- Monthly sales trends
+- Order status by region
+- Regional sales by category
+- Interactive filtering by region, category, and sales agent
 
-## Conclusion
-This project demonstrates practical skills in SQL querying, data analysis, DAX calculations, and Power BI dashboard development to support business decision-making.
+## 💡 Business Insights & Recommendations
 
-**Author:** Data Analytics Portfolio Project  
-**Tools:** MySQL | Power BI | DAX
+The analysis is designed to help answer questions such as:
+
+- Which regions contribute most to completed revenue?
+- Where are cancellation and return rates higher?
+- Which products are associated with the greatest revenue loss?
+- Which categories contribute most to sales?
+- Which sales agents generate the highest completed revenue?
+- Which customers have repeated returns?
+
+**Potential business actions:**
+
+- Investigate the reasons behind cancellations and returns.
+- Review product quality and customer feedback.
+- Monitor regional performance regularly.
+- Share effective sales practices across teams.
+- Focus on categories with strong sales contributions.
+
+Specific numerical findings should be added after validating the SQL outputs and Power BI dashboard.
+
+## 📁 Repository Structure
+
+```text
+Regional-Sales-Analysis---final-exam-/
+│
+├── ExecutiveSummary.txt
+├── README.md
+├── RegionalSales2025_Small.csv
+├── Regional_Sales_Dashboard.pbix
+└── Sql File.sql
+```
+
+## 🚀 How to Run the Project
+
+### 1. SQL Analysis
+
+1. Download `RegionalSales2025_Small.csv`.
+2. Import the dataset into MySQL.
+3. Create or select the `RegionalSalesDB` database.
+4. Open `Sql File.sql`.
+5. Uncomment and execute the required SQL queries.
+
+### 2. Power BI Dashboard
+
+1. Download `Regional_Sales_Dashboard.pbix`.
+2. Open the file using Power BI Desktop.
+3. Review data-source settings if required.
+4. Refresh the data if necessary.
+5. Explore the dashboard using its slicers and visuals.
+
+## 📚 Skills Demonstrated
+
+- SQL querying and data aggregation
+- MySQL data analysis
+- Data cleaning and preparation
+- Power BI dashboard development
+- DAX calculations
+- KPI reporting
+- Business performance analysis
+- Data visualization
+- Analytical problem-solving
+
+## 👨‍💻 Author
+
+**Parth Patel**
+
+Aspiring Data Analyst | Power BI | Excel | SQL | Python
+
+📍 Surat, Gujarat, India
+
+---
+
+⭐ Explore the repository to review the dataset, SQL analysis, and Power BI dashboard.
