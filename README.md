@@ -100,7 +100,7 @@ Specific numerical findings should be added after validating the SQL outputs and
 ## 📁 Repository Structure
 
 ```text
-Regional-Sales-Analysis---final-exam-/
+Regional-Sales-Analysis/
 │
 ├── ExecutiveSummary.txt
 ├── README.md
